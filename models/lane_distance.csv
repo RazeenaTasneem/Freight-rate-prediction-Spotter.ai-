@@ -1,0 +1,4751 @@
+lane,distance
+Albany>Albuquerque,2471.3
+Albany>Allentown,369.1
+Albany>Amarillo,2248.25
+Albany>Atlanta,1198.8
+Albany>Austin,2180.55
+Albany>Bakersfield,2951.25
+Albany>Baltimore,498.65
+Albany>Baton Rouge,1759.0
+Albany>Birmingham,1296.4
+Albany>Boston,407.0
+Albany>Buffalo,496.25
+Albany>Charleston,970.9000000000001
+Albany>Charlotte,1004.7
+Albany>Chattanooga,1221.9
+Albany>Chicago,1001.6
+Albany>Cincinnati,1115.45
+Albany>Columbia,1082.3
+Albany>Corpus Christi,2013.3
+Albany>Dallas,1751.25
+Albany>Dayton,945.2
+Albany>Detroit,776.75
+Albany>El Paso,2561.6
+Albany>Fort Wayne,884.0
+Albany>Fresno,3129.0
+Albany>Grand Rapids,888.9
+Albany>Green Bay,968.2
+Albany>Greensboro,971.2
+Albany>Harrisburg,559.0
+Albany>Hartford,376.04999999999995
+Albany>Houston,1862.5
+Albany>Indianapolis,1184.7
+Albany>Jackson,1551.6
+Albany>Jacksonville,1312.25
+Albany>Kansas City,1270.0
+Albany>Knoxville,1116.7
+Albany>Laredo,2248.05
+Albany>Las Vegas,2854.5
+Albany>Lexington,1021.95
+Albany>Little Rock,1529.7
+Albany>Los Angeles,3148.9
+Albany>Louisville,1143.55
+Albany>Lubbock,2129.2
+Albany>Madison,1124.0
+Albany>Memphis,1341.0
+Albany>Milwaukee,1121.2
+Albany>Mobile,1474.55
+Albany>Montgomery,1411.1
+Albany>Nashville,1276.1
+Albany>New Orleans,1618.4
+Albany>New York,373.5
+Albany>Norfolk,638.2
+Albany>Oklahoma City,1979.65
+Albany>Philadelphia,413.5
+Albany>Phoenix,3087.9
+Albany>Providence,556.9
+Albany>Raleigh,804.65
+Albany>Reno,2828.8500000000004
+Albany>Richmond,606.0
+Albany>Salt Lake City,2672.65
+Albany>San Antonio,2101.9
+Albany>San Diego,3027.7
+Albany>San Francisco,3168.6000000000004
+Albany>Savannah,1103.5
+Albany>Shreveport,1614.25
+Albany>St. Louis,1233.4499999999998
+Albany>Syracuse,365.0
+Albany>Tampa,1620.1
+Albany>Toledo,814.4
+Albany>Tucson,2843.0
+Albany>Tulsa,1698.85
+Albany>Washington,565.8
+Albuquerque>Albany,2451.3
+Albuquerque>Allentown,2263.5
+Albuquerque>Amarillo,405.7
+Albuquerque>Atlanta,1551.9
+Albuquerque>Austin,842.3
+Albuquerque>Bakersfield,511.1
+Albuquerque>Baltimore,2329.0
+Albuquerque>Baton Rouge,1216.45
+Albuquerque>Birmingham,1463.8
+Albuquerque>Boston,2574.2
+Albuquerque>Buffalo,2013.4
+Albuquerque>Charleston,1948.1
+Albuquerque>Charlotte,1869.1
+Albuquerque>Chattanooga,1471.9
+Albuquerque>Cincinnati,1492.0
+Albuquerque>Columbia,1733.2
+Albuquerque>Corpus Christi,1079.6
+Albuquerque>Dayton,1566.7
+Albuquerque>Detroit,1714.9
+Albuquerque>El Paso,193.7
+Albuquerque>Fort Wayne,1607.55
+Albuquerque>Fresno,718.6500000000001
+Albuquerque>Grand Rapids,1589.9
+Albuquerque>Green Bay,1541.55
+Albuquerque>Greensboro,1743.4
+Albuquerque>Harrisburg,2044.4
+Albuquerque>Hartford,2396.6
+Albuquerque>Houston,1081.65
+Albuquerque>Indianapolis,1357.9
+Albuquerque>Jackson,1302.5
+Albuquerque>Jacksonville,1710.4
+Albuquerque>Kansas City,1240.5500000000002
+Albuquerque>Knoxville,1546.25
+Albuquerque>Las Vegas,430.9
+Albuquerque>Lexington,1600.0
+Albuquerque>Little Rock,1163.4
+Albuquerque>Los Angeles,743.0
+Albuquerque>Louisville,1444.3
+Albuquerque>Lubbock,805.3
+Albuquerque>Madison,1348.9499999999998
+Albuquerque>Memphis,1319.65
+Albuquerque>Milwaukee,1400.8000000000002
+Albuquerque>Mobile,1469.1
+Albuquerque>Montgomery,1612.5
+Albuquerque>Nashville,1420.15
+Albuquerque>New Orleans,1178.6999999999998
+Albuquerque>New York,2279.8999999999996
+Albuquerque>Oklahoma City,804.5999999999999
+Albuquerque>Philadelphia,2328.5
+Albuquerque>Phoenix,699.6
+Albuquerque>Providence,2593.2
+Albuquerque>Raleigh,2093.1
+Albuquerque>Reno,679.3
+Albuquerque>Richmond,2119.6000000000004
+Albuquerque>Salt Lake City,251.95
+Albuquerque>San Antonio,909.5
+Albuquerque>San Diego,595.9
+Albuquerque>San Francisco,806.1
+Albuquerque>Savannah,1804.2
+Albuquerque>Shreveport,1184.5
+Albuquerque>St. Louis,1295.4
+Albuquerque>Syracuse,2105.95
+Albuquerque>Tampa,1661.5
+Albuquerque>Toledo,1680.75
+Albuquerque>Tucson,451.54999999999995
+Albuquerque>Tulsa,1007.7
+Allentown>Albany,375.5
+Allentown>Albuquerque,2323.0
+Allentown>Amarillo,2030.6
+Allentown>Austin,1916.9
+Allentown>Bakersfield,2784.3
+Allentown>Baltimore,187.5
+Allentown>Baton Rouge,1451.55
+Allentown>Buffalo,326.1
+Allentown>Charleston,630.55
+Allentown>Chattanooga,955.2
+Allentown>Cincinnati,828.6
+Allentown>Columbia,765.5999999999999
+Allentown>Corpus Christi,1737.3
+Allentown>Detroit,695.8
+Allentown>El Paso,2400.8
+Allentown>Fort Wayne,740.7
+Allentown>Fresno,3072.9
+Allentown>Greensboro,657.55
+Allentown>Harrisburg,307.5
+Allentown>Hartford,128.55
+Allentown>Jacksonville,956.5
+Allentown>Kansas City,1082.6
+Allentown>Las Vegas,2691.1
+Allentown>Los Angeles,2969.4
+Allentown>Lubbock,1900.5
+Allentown>Madison,961.9
+Allentown>Memphis,1064.6
+Allentown>Milwaukee,919.7
+Allentown>Mobile,1156.6
+Allentown>Montgomery,1053.7
+Allentown>Nashville,974.1
+Allentown>New Orleans,1292.7
+Allentown>New York,70.0
+Allentown>Oklahoma City,1755.6999999999998
+Allentown>Philadelphia,107.3
+Allentown>Phoenix,2814.25
+Allentown>Raleigh,452.5
+Allentown>Richmond,255.10000000000002
+Allentown>San Antonio,1821.9
+Allentown>San Francisco,2994.3
+Allentown>Shreveport,1341.6
+Allentown>St. Louis,1008.1
+Allentown>Syracuse,318.05
+Allentown>Tampa,1308.15
+Allentown>Toledo,663.7
+Allentown>Tucson,2701.3999999999996
+Allentown>Tulsa,1469.5500000000002
+Allentown>Washington,240.6
+Amarillo>Albany,2226.7
+Amarillo>Albuquerque,409.9
+Amarillo>Allentown,2025.3
+Amarillo>Atlanta,1217.2
+Amarillo>Austin,453.20000000000005
+Amarillo>Bakersfield,839.6
+Amarillo>Baltimore,2123.3
+Amarillo>Baton Rouge,838.9
+Amarillo>Birmingham,1206.05
+Amarillo>Boston,2321.8
+Amarillo>Buffalo,1757.7
+Amarillo>Charleston,1654.7
+Amarillo>Charlotte,1528.1
+Amarillo>Chattanooga,1164.8
+Amarillo>Chicago,1266.8000000000002
+Amarillo>Cincinnati,1209.2
+Amarillo>Columbia,1410.4
+Amarillo>Corpus Christi,701.8
+Amarillo>Dallas,692.0999999999999
+Amarillo>Dayton,1341.8
+Amarillo>Detroit,1507.6
+Amarillo>El Paso,413.2
+Amarillo>Fort Wayne,1389.1
+Amarillo>Fresno,1049.4
+Amarillo>Grand Rapids,1413.1
+Amarillo>Green Bay,1382.85
+Amarillo>Greensboro,1464.7
+Amarillo>Harrisburg,1798.3
+Amarillo>Hartford,2139.6
+Amarillo>Houston,700.8
+Amarillo>Indianapolis,1117.75
+Amarillo>Jacksonville,1362.05
+Amarillo>Kansas City,1006.7
+Amarillo>Knoxville,1282.75
+Amarillo>Laredo,804.5
+Amarillo>Las Vegas,745.0999999999999
+Amarillo>Lexington,1315.8
+Amarillo>Little Rock,836.45
+Amarillo>Los Angeles,948.8
+Amarillo>Louisville,1176.6
+Amarillo>Lubbock,418.6
+Amarillo>Madison,1160.7
+Amarillo>Memphis,1016.2
+Amarillo>Milwaukee,1167.8
+Amarillo>Mobile,1103.7
+Amarillo>Montgomery,1247.3
+Amarillo>Nashville,1108.0
+Amarillo>New Orleans,838.95
+Amarillo>New York,2038.7
+Amarillo>Norfolk,1862.5
+Amarillo>Oklahoma City,419.8
+Amarillo>Philadelphia,2081.9
+Amarillo>Phoenix,875.75
+Amarillo>Providence,2311.2
+Amarillo>Raleigh,1791.7
+Amarillo>Reno,1072.85
+Amarillo>Richmond,1837.6
+Amarillo>Salt Lake City,615.5
+Amarillo>San Antonio,520.2
+Amarillo>San Diego,848.6
+Amarillo>San Francisco,1184.0
+Amarillo>Savannah,1486.25
+Amarillo>Shreveport,826.6
+Amarillo>St. Louis,1050.1
+Amarillo>Syracuse,1901.2
+Amarillo>Tampa,1275.6
+Amarillo>Toledo,1462.4
+Amarillo>Tucson,650.0
+Amarillo>Tulsa,653.3
+Amarillo>Washington,1866.9
+Atlanta>Albany,1202.7
+Atlanta>Albuquerque,1532.85
+Atlanta>Allentown,900.95
+Atlanta>Amarillo,1223.3
+Atlanta>Austin,1033.05
+Atlanta>Bakersfield,2027.5
+Atlanta>Baltimore,934.2
+Atlanta>Baton Rouge,565.8
+Atlanta>Birmingham,132.5
+Atlanta>Boston,1150.7
+Atlanta>Buffalo,746.5
+Atlanta>Charleston,451.85
+Atlanta>Charlotte,350.6
+Atlanta>Chattanooga,90.0
+Atlanta>Cincinnati,206.60000000000002
+Atlanta>Columbia,217.8
+Atlanta>Corpus Christi,835.5
+Atlanta>Dallas,611.6
+Atlanta>Dayton,417.6
+Atlanta>Detroit,726.3
+Atlanta>El Paso,1622.0
+Atlanta>Fort Wayne,540.1
+Atlanta>Fresno,2226.6
+Atlanta>Grand Rapids,707.6
+Atlanta>Green Bay,781.7
+Atlanta>Greensboro,266.05
+Atlanta>Harrisburg,673.1
+Atlanta>Hartford,990.0
+Atlanta>Houston,681.1
+Atlanta>Indianapolis,352.95
+Atlanta>Jackson,399.7
+Atlanta>Jacksonville,280.8
+Atlanta>Kansas City,494.4
+Atlanta>Laredo,1093.5
+Atlanta>Las Vegas,1922.45
+Atlanta>Lexington,209.4
+Atlanta>Little Rock,403.1
+Atlanta>Los Angeles,2136.0
+Atlanta>Louisville,234.5
+Atlanta>Lubbock,1011.7
+Atlanta>Madison,609.3
+Atlanta>Memphis,237.89999999999998
+Atlanta>Milwaukee,422.85
+Atlanta>Mobile,292.9
+Atlanta>Montgomery,300.4
+Atlanta>Nashville,143.45
+Atlanta>New Orleans,458.5
+Atlanta>New York,909.7
+Atlanta>Norfolk,709.85
+Atlanta>Oklahoma City,871.7
+Atlanta>Philadelphia,938.5
+Atlanta>Phoenix,2080.5
+Atlanta>Providence,1110.0500000000002
+Atlanta>Raleigh,593.05
+Atlanta>Reno,2093.5
+Atlanta>Richmond,681.0
+Atlanta>Salt Lake City,1787.8
+Atlanta>San Antonio,937.8
+Atlanta>San Diego,2067.7
+Atlanta>San Francisco,2329.7
+Atlanta>Savannah,303.7
+Atlanta>Shreveport,462.04999999999995
+Atlanta>St. Louis,385.2
+Atlanta>Syracuse,870.45
+Atlanta>Tampa,536.5
+Atlanta>Toledo,605.0
+Atlanta>Tucson,1837.9
+Atlanta>Tulsa,590.2
+Atlanta>Washington,682.1
+Austin>Albany,2159.2
+Austin>Albuquerque,838.15
+Austin>Amarillo,455.0
+Austin>Atlanta,1020.6
+Austin>Bakersfield,1217.1
+Austin>Baltimore,1920.6
+Austin>Baton Rouge,510.20000000000005
+Austin>Birmingham,966.3
+Austin>Boston,2145.8999999999996
+Austin>Buffalo,1699.4
+Austin>Charleston,1425.1
+Austin>Charlotte,1324.25
+Austin>Chattanooga,982.5
+Austin>Chicago,1237.9
+Austin>Cincinnati,1097.0
+Austin>Columbia,1209.2
+Austin>Corpus Christi,293.4
+Austin>Dallas,430.9
+Austin>Dayton,1259.4
+Austin>Detroit,1513.1
+Austin>El Paso,809.9
+Austin>Fort Wayne,1349.4499999999998
+Austin>Fresno,1404.8
+Austin>Grand Rapids,1434.0
+Austin>Green Bay,1424.65
+Austin>Greensboro,1252.6999999999998
+Austin>Harrisburg,1664.6999999999998
+Austin>Hartford,1992.9
+Austin>Houston,370.8
+Austin>Indianapolis,1030.3000000000002
+Austin>Jacksonville,1078.5
+Austin>Kansas City,998.3
+Austin>Knoxville,1085.1
+Austin>Las Vegas,1106.1
+Austin>Lexington,1165.2
+Austin>Little Rock,668.8
+Austin>Los Angeles,1207.85
+Austin>Louisville,1063.2
+Austin>Lubbock,70.0
+Austin>Madison,1197.85
+Austin>Memphis,867.05
+Austin>Milwaukee,1118.75
+Austin>Mobile,818.5
+Austin>Montgomery,972.8
+Austin>Nashville,934.2
+Austin>New Orleans,592.2
+Austin>New York,1925.6
+Austin>Oklahoma City,231.1
+Austin>Philadelphia,1945.85
+Austin>Phoenix,1146.1
+Austin>Providence,2067.7
+Austin>Raleigh,1586.0500000000002
+Austin>Reno,1516.3
+Austin>Richmond,1668.3
+Austin>Salt Lake City,1039.35
+Austin>San Antonio,111.0
+Austin>San Francisco,1568.4
+Austin>Savannah,1253.2
+Austin>Shreveport,585.2
+Austin>St. Louis,981.0
+Austin>Syracuse,1831.5
+Austin>Tampa,912.7
+Austin>Toledo,1424.6
+Austin>Tucson,965.8
+Austin>Tulsa,482.7
+Austin>Washington,1691.6
+Bakersfield>Albany,2940.1
+Bakersfield>Albuquerque,517.95
+Bakersfield>Amarillo,843.55
+Bakersfield>Atlanta,2041.0
+Bakersfield>Austin,1213.55
+Bakersfield>Baltimore,2858.95
+Bakersfield>Baton Rouge,1671.0
+Bakersfield>Birmingham,2009.3
+Bakersfield>Boston,3011.8
+Bakersfield>Buffalo,2491.95
+Bakersfield>Charleston,2450.1
+Bakersfield>Charlotte,2338.6
+Bakersfield>Chattanooga,1969.4
+Bakersfield>Chicago,2014.25
+Bakersfield>Cincinnati,1996.0
+Bakersfield>Columbia,2217.3999999999996
+Bakersfield>Corpus Christi,1494.05
+Bakersfield>Dallas,1508.0
+Bakersfield>Dayton,2062.3
+Bakersfield>Detroit,2194.2
+Bakersfield>El Paso,445.45000000000005
+Bakersfield>Fort Wayne,2097.5
+Bakersfield>Fresno,230.2
+Bakersfield>Grand Rapids,2072.75
+Bakersfield>Green Bay,2020.6
+Bakersfield>Greensboro,2256.0
+Bakersfield>Harrisburg,2528.2
+Bakersfield>Hartford,2873.2
+Bakersfield>Houston,1514.0
+Bakersfield>Indianapolis,1852.8
+Bakersfield>Jackson,1760.1
+Bakersfield>Jacksonville,2172.3
+Bakersfield>Kansas City,1727.4
+Bakersfield>Laredo,1499.8
+Bakersfield>Las Vegas,114.9
+Bakersfield>Lexington,2105.05
+Bakersfield>Little Rock,1636.9499999999998
+Bakersfield>Los Angeles,396.4
+Bakersfield>Louisville,1919.0
+Bakersfield>Lubbock,1194.8000000000002
+Bakersfield>Madison,1837.7
+Bakersfield>Memphis,1805.05
+Bakersfield>Milwaukee,1902.65
+Bakersfield>Mobile,1928.4
+Bakersfield>Montgomery,2066.0
+Bakersfield>Nashville,1910.55
+Bakersfield>New Orleans,1647.7
+Bakersfield>New York,2794.3
+Bakersfield>Norfolk,2618.5
+Bakersfield>Oklahoma City,1240.85
+Bakersfield>Philadelphia,2843.25
+Bakersfield>Phoenix,387.5
+Bakersfield>Providence,3110.9
+Bakersfield>Raleigh,2599.7
+Bakersfield>Reno,539.6
+Bakersfield>Richmond,2605.3
+Bakersfield>Salt Lake City,284.9
+Bakersfield>San Antonio,1295.9
+Bakersfield>San Diego,128.6
+Bakersfield>San Francisco,385.0
+Bakersfield>Savannah,2297.65
+Bakersfield>Shreveport,1652.1
+Bakersfield>St. Louis,1781.9499999999998
+Bakersfield>Syracuse,2623.4
+Bakersfield>Tampa,2084.0
+Bakersfield>Toledo,2157.5
+Bakersfield>Tucson,321.9
+Bakersfield>Tulsa,1476.0
+Bakersfield>Washington,2599.8
+Baltimore>Albany,491.3
+Baltimore>Albuquerque,2366.6000000000004
+Baltimore>Allentown,183.3
+Baltimore>Amarillo,2100.6
+Baltimore>Atlanta,919.3
+Baltimore>Austin,1933.1
+Baltimore>Bakersfield,2874.5
+Baltimore>Baton Rouge,1465.4
+Baltimore>Birmingham,997.2
+Baltimore>Boston,243.3
+Baltimore>Buffalo,482.20000000000005
+Baltimore>Charleston,579.85
+Baltimore>Charlotte,650.3
+Baltimore>Chattanooga,966.7
+Baltimore>Cincinnati,904.2
+Baltimore>Columbia,746.3499999999999
+Baltimore>Corpus Christi,1725.0
+Baltimore>Dallas,1503.2
+Baltimore>Dayton,826.3
+Baltimore>Detroit,829.9
+Baltimore>El Paso,2464.2
+Baltimore>Fort Wayne,836.5
+Baltimore>Fresno,3052.8999999999996
+Baltimore>Grand Rapids,928.4
+Baltimore>Green Bay,1036.9
+Baltimore>Greensboro,686.1
+Baltimore>Harrisburg,380.4
+Baltimore>Hartford,134.95
+Baltimore>Houston,1579.1
+Baltimore>Indianapolis,1038.15
+Baltimore>Jackson,1312.5
+Baltimore>Jacksonville,929.55
+Baltimore>Kansas City,1184.3
+Baltimore>Las Vegas,2803.2
+Baltimore>Lexington,800.2
+Baltimore>Little Rock,1292.4
+Baltimore>Los Angeles,3025.45
+Baltimore>Lubbock,1910.9
+Baltimore>Madison,1094.4
+Baltimore>Memphis,1099.35
+Baltimore>Milwaukee,1005.05
+Baltimore>Mobile,1152.2
+Baltimore>Montgomery,1050.3
+Baltimore>Nashville,1032.6
+Baltimore>New Orleans,1364.4
+Baltimore>New York,177.8
+Baltimore>Norfolk,236.9
+Baltimore>Oklahoma City,1777.75
+Baltimore>Philadelphia,100.05
+Baltimore>Phoenix,2966.0
+Baltimore>Providence,229.0
+Baltimore>Raleigh,395.7
+Baltimore>Reno,2853.85
+Baltimore>Richmond,273.05
+Baltimore>Salt Lake City,2611.8
+Baltimore>San Antonio,1843.8
+Baltimore>San Francisco,3147.6
+Baltimore>Savannah,728.7
+Baltimore>Shreveport,1364.7
+Baltimore>St. Louis,1088.95
+Baltimore>Syracuse,469.1
+Baltimore>Tampa,1254.4499999999998
+Baltimore>Toledo,788.6500000000001
+Baltimore>Tucson,2734.3
+Baltimore>Tulsa,1489.0
+Baltimore>Washington,296.1
+Baton Rouge>Albany,1753.0
+Baton Rouge>Albuquerque,1223.5500000000002
+Baton Rouge>Allentown,1484.5
+Baton Rouge>Amarillo,836.3
+Baton Rouge>Atlanta,570.9
+Baton Rouge>Austin,513.9
+Baton Rouge>Bakersfield,1655.3
+Baton Rouge>Baltimore,1455.6
+Baton Rouge>Birmingham,486.5
+Baton Rouge>Boston,1688.3
+Baton Rouge>Buffalo,1277.6
+Baton Rouge>Charleston,938.4
+Baton Rouge>Chattanooga,548.1
+Baton Rouge>Chicago,899.55
+Baton Rouge>Cincinnati,674.7
+Baton Rouge>Columbia,728.5
+Baton Rouge>Corpus Christi,292.4
+Baton Rouge>Dallas,177.9
+Baton Rouge>Dayton,903.6
+Baton Rouge>Detroit,1194.85
+Baton Rouge>El Paso,1235.4
+Baton Rouge>Fort Wayne,1000.55
+Baton Rouge>Fresno,1863.5
+Baton Rouge>Grand Rapids,1135.3
+Baton Rouge>Green Bay,1163.7
+Baton Rouge>Greensboro,810.1
+Baton Rouge>Harrisburg,1215.6
+Baton Rouge>Hartford,1535.4
+Baton Rouge>Houston,163.5
+Baton Rouge>Indianapolis,702.2
+Baton Rouge>Jackson,180.1
+Baton Rouge>Jacksonville,587.8499999999999
+Baton Rouge>Kansas City,728.0
+Baton Rouge>Laredo,528.4
+Baton Rouge>Las Vegas,1547.9499999999998
+Baton Rouge>Lexington,747.7
+Baton Rouge>Little Rock,318.1
+Baton Rouge>Los Angeles,1698.45
+Baton Rouge>Louisville,668.4
+Baton Rouge>Lubbock,520.9
+Baton Rouge>Madison,934.3
+Baton Rouge>Memphis,474.95000000000005
+Baton Rouge>Milwaukee,801.4
+Baton Rouge>Mobile,337.5
+Baton Rouge>Montgomery,473.6
+Baton Rouge>Nashville,518.05
+Baton Rouge>New Orleans,189.85000000000002
+Baton Rouge>New York,1456.4
+Baton Rouge>Norfolk,1262.9
+Baton Rouge>Oklahoma City,441.1
+Baton Rouge>Philadelphia,1467.25
+Baton Rouge>Phoenix,1645.85
+Baton Rouge>Providence,1644.85
+Baton Rouge>Raleigh,1101.0
+Baton Rouge>Reno,1856.5
+Baton Rouge>Richmond,1229.1
+Baton Rouge>Salt Lake City,1440.9
+Baton Rouge>San Antonio,423.4
+Baton Rouge>San Diego,1642.4
+Baton Rouge>San Francisco,1947.8
+Baton Rouge>Savannah,767.7
+Baton Rouge>Shreveport,186.7
+Baton Rouge>St. Louis,674.7
+Baton Rouge>Syracuse,1423.2
+Baton Rouge>Tampa,454.4
+Baton Rouge>Toledo,1070.7
+Baton Rouge>Tucson,1432.0
+Baton Rouge>Tulsa,297.6
+Baton Rouge>Washington,1228.4
+Birmingham>Albany,1297.0
+Birmingham>Albuquerque,1522.1
+Birmingham>Amarillo,1183.4499999999998
+Birmingham>Atlanta,142.2
+Birmingham>Austin,965.9
+Birmingham>Bakersfield,2015.0
+Birmingham>Baltimore,1001.45
+Birmingham>Baton Rouge,487.7
+Birmingham>Boston,1215.8
+Birmingham>Buffalo,852.8
+Birmingham>Charleston,485.5
+Birmingham>Chattanooga,172.0
+Birmingham>Cincinnati,322.1
+Birmingham>Columbia,261.75
+Birmingham>Corpus Christi,759.95
+Birmingham>Dallas,541.95
+Birmingham>Dayton,532.7
+Birmingham>Detroit,844.1
+Birmingham>El Paso,1613.8
+Birmingham>Fort Wayne,654.5
+Birmingham>Fresno,2227.25
+Birmingham>Grand Rapids,816.95
+Birmingham>Green Bay,890.15
+Birmingham>Greensboro,350.1
+Birmingham>Harrisburg,769.4
+Birmingham>Hartford,1064.8
+Birmingham>Houston,605.0
+Birmingham>Indianapolis,447.85
+Birmingham>Jacksonville,213.0
+Birmingham>Kansas City,562.5
+Birmingham>Las Vegas,1911.3
+Birmingham>Lexington,323.1
+Birmingham>Little Rock,379.35
+Birmingham>Los Angeles,2084.65
+Birmingham>Louisville,329.1
+Birmingham>Lubbock,960.55
+Birmingham>Madison,698.5999999999999
+Birmingham>Memphis,271.1
+Birmingham>Milwaukee,519.85
+Birmingham>Mobile,187.55
+Birmingham>Montgomery,197.7
+Birmingham>Nashville,203.1
+Birmingham>New Orleans,405.25
+Birmingham>New York,999.9
+Birmingham>Oklahoma City,812.9
+Birmingham>Philadelphia,1012.85
+Birmingham>Phoenix,2014.8000000000002
+Birmingham>Providence,1182.4
+Birmingham>Raleigh,642.7
+Birmingham>Reno,2115.3
+Birmingham>Richmond,764.8
+Birmingham>Salt Lake City,1738.3
+Birmingham>San Antonio,872.0
+Birmingham>San Francisco,2335.7
+Birmingham>Savannah,303.20000000000005
+Birmingham>Shreveport,396.9
+Birmingham>St. Louis,458.55
+Birmingham>Syracuse,990.3
+Birmingham>Tampa,429.3
+Birmingham>Toledo,715.0
+Birmingham>Tucson,1811.0
+Birmingham>Tulsa,554.8
+Birmingham>Washington,772.6
+Boston>Albany,407.25
+Boston>Albuquerque,2513.15
+Boston>Allentown,283.35
+Boston>Amarillo,2314.95
+Boston>Atlanta,1138.1
+Boston>Austin,2108.2
+Boston>Bakersfield,3070.0
+Boston>Baltimore,238.75
+Boston>Baton Rouge,1686.3
+Boston>Birmingham,1205.3
+Boston>Buffalo,599.9
+Boston>Charleston,783.6
+Boston>Chattanooga,1189.15
+Boston>Chicago,1087.25
+Boston>Cincinnati,1111.0500000000002
+Boston>Columbia,977.1
+Boston>Corpus Christi,1945.1
+Boston>Dallas,1714.8000000000002
+Boston>Dayton,1010.85
+Boston>Detroit,957.55
+Boston>El Paso,2682.1
+Boston>Fort Wayne,996.2
+Boston>Fresno,3247.2
+Boston>Grand Rapids,1077.8
+Boston>Green Bay,1157.6
+Boston>Greensboro,902.7
+Boston>Harrisburg,546.25
+Boston>Hartford,184.64999999999998
+Boston>Houston,1796.1
+Boston>Indianapolis,1222.3000000000002
+Boston>Jacksonville,1150.4
+Boston>Kansas City,1357.7
+Boston>Laredo,2129.8
+Boston>Las Vegas,2998.3
+Boston>Lexington,1003.2
+Boston>Little Rock,1538.4
+Boston>Los Angeles,3174.5
+Boston>Louisville,1163.4499999999998
+Boston>Lubbock,2141.6499999999996
+Boston>Madison,1269.75
+Boston>Memphis,1315.0
+Boston>Milwaukee,1187.0
+Boston>Mobile,1360.5
+Boston>Montgomery,1269.7
+Boston>Nashville,1253.4
+Boston>New Orleans,1579.7
+Boston>New York,292.0
+Boston>Oklahoma City,1986.5
+Boston>Philadelphia,233.6
+Boston>Phoenix,3182.8
+Boston>Providence,170.7
+Boston>Raleigh,626.3
+Boston>Reno,3010.35
+Boston>Richmond,481.9
+Boston>Salt Lake City,2801.1499999999996
+Boston>San Antonio,2059.3
+Boston>San Francisco,3293.0
+Boston>Savannah,951.1
+Boston>Shreveport,1588.9
+Boston>St. Louis,1281.9
+Boston>Syracuse,554.0
+Boston>Tampa,1475.0
+Boston>Toledo,949.6
+Boston>Tucson,2927.7
+Boston>Tulsa,1710.85
+Boston>Washington,480.3
+Buffalo>Albany,492.5
+Buffalo>Albuquerque,1993.3000000000002
+Buffalo>Allentown,337.8
+Buffalo>Amarillo,1783.1
+Buffalo>Atlanta,740.3
+Buffalo>Austin,1712.3
+Buffalo>Bakersfield,2501.0
+Buffalo>Baltimore,478.5
+Buffalo>Baton Rouge,1292.3
+Buffalo>Birmingham,846.0
+Buffalo>Boston,600.0
+Buffalo>Charleston,617.1500000000001
+Buffalo>Charlotte,594.0
+Buffalo>Chattanooga,759.4
+Buffalo>Chicago,529.05
+Buffalo>Cincinnati,642.75
+Buffalo>Columbia,656.8
+Buffalo>Corpus Christi,1535.3
+Buffalo>Dallas,1290.4
+Buffalo>Dayton,471.7
+Buffalo>Detroit,379.0
+Buffalo>El Paso,2110.3
+Buffalo>Fort Wayne,426.3
+Buffalo>Fresno,2672.4
+Buffalo>Grand Rapids,493.5
+Buffalo>Green Bay,578.75
+Buffalo>Greensboro,552.3
+Buffalo>Harrisburg,181.7
+Buffalo>Hartford,445.0
+Buffalo>Houston,1375.1
+Buffalo>Indianapolis,693.2
+Buffalo>Jackson,1142.8
+Buffalo>Jacksonville,872.0
+Buffalo>Kansas City,798.5
+Buffalo>Knoxville,636.8
+Buffalo>Las Vegas,2417.75
+Buffalo>Lexington,565.0
+Buffalo>Little Rock,1063.2
+Buffalo>Los Angeles,2696.2
+Buffalo>Louisville,668.8
+Buffalo>Lubbock,1670.6
+Buffalo>Madison,693.3
+Buffalo>Memphis,854.1
+Buffalo>Milwaukee,640.15
+Buffalo>Mobile,1025.0
+Buffalo>Montgomery,972.5
+Buffalo>Nashville,807.9000000000001
+Buffalo>New Orleans,1161.1
+Buffalo>New York,331.6
+Buffalo>Norfolk,425.9
+Buffalo>Oklahoma City,1510.3000000000002
+Buffalo>Philadelphia,417.35
+Buffalo>Phoenix,2659.7
+Buffalo>Providence,678.0
+Buffalo>Raleigh,524.9
+Buffalo>Reno,2449.4
+Buffalo>Richmond,327.4
+Buffalo>Salt Lake City,2237.2
+Buffalo>San Antonio,1627.4499999999998
+Buffalo>San Diego,2586.2
+Buffalo>San Francisco,2735.6
+Buffalo>Savannah,702.9
+Buffalo>Shreveport,1160.05
+Buffalo>St. Louis,755.7
+Buffalo>Syracuse,151.3
+Buffalo>Tampa,1205.5
+Buffalo>Toledo,370.20000000000005
+Buffalo>Tucson,2391.65
+Buffalo>Tulsa,1231.5
+Buffalo>Washington,260.9
+Charleston>Albany,957.2
+Charleston>Albuquerque,1974.8
+Charleston>Allentown,628.5
+Charleston>Amarillo,1646.6
+Charleston>Atlanta,456.8
+Charleston>Austin,1424.95
+Charleston>Bakersfield,2458.8
+Charleston>Baltimore,576.35
+Charleston>Baton Rouge,934.9
+Charleston>Birmingham,484.4
+Charleston>Boston,788.05
+Charleston>Buffalo,622.9
+Charleston>Charlotte,131.3
+Charleston>Chattanooga,516.3
+Charleston>Chicago,699.1
+Charleston>Cincinnati,534.2
+Charleston>Columbia,254.7
+Charleston>Corpus Christi,1203.3000000000002
+Charleston>Dallas,1019.65
+Charleston>Dayton,603.4
+Charleston>Detroit,828.1500000000001
+Charleston>El Paso,2042.2
+Charleston>Fort Wayne,689.8
+Charleston>Fresno,2678.55
+Charleston>Grand Rapids,853.75
+Charleston>Green Bay,962.4
+Charleston>Greensboro,268.25
+Charleston>Harrisburg,478.6
+Charleston>Hartford,664.6
+Charleston>Houston,1072.1
+Charleston>Indianapolis,699.95
+Charleston>Jacksonville,381.7
+Charleston>Kansas City,855.6
+Charleston>Knoxville,470.7
+Charleston>Laredo,1406.55
+Charleston>Las Vegas,2369.1
+Charleston>Lexington,429.4
+Charleston>Little Rock,825.5
+Charleston>Los Angeles,2574.8
+Charleston>Louisville,577.9000000000001
+Charleston>Lubbock,1423.05
+Charleston>Madison,910.35
+Charleston>Memphis,669.85
+Charleston>Milwaukee,729.15
+Charleston>Mobile,626.3
+Charleston>Montgomery,510.2
+Charleston>Nashville,574.8
+Charleston>New Orleans,868.9
+Charleston>New York,624.3
+Charleston>Norfolk,361.6
+Charleston>Oklahoma City,1293.2
+Charleston>Philadelphia,611.1
+Charleston>Phoenix,2510.3
+Charleston>Providence,730.0
+Charleston>Raleigh,201.8
+Charleston>Reno,2518.9
+Charleston>Richmond,385.2
+Charleston>Salt Lake City,2198.1
+Charleston>San Antonio,1346.2
+Charleston>San Diego,2473.6
+Charleston>San Francisco,2783.6
+Charleston>Savannah,194.5
+Charleston>Shreveport,864.8
+Charleston>St. Louis,750.35
+Charleston>Syracuse,734.4
+Charleston>Tampa,702.9
+Charleston>Toledo,721.75
+Charleston>Tucson,2279.1
+Charleston>Tulsa,1013.7
+Charleston>Washington,438.0
+Charlotte>Albany,979.4
+Charlotte>Albuquerque,1877.2
+Charlotte>Amarillo,1556.0
+Charlotte>Atlanta,334.85
+Charlotte>Baton Rouge,843.4
+Charlotte>Buffalo,600.3
+Charlotte>Charleston,127.0
+Charlotte>Chattanooga,388.6
+Charlotte>Cincinnati,415.8
+Charlotte>Columbia,132.9
+Charlotte>Corpus Christi,1063.4
+Charlotte>Dallas,899.6
+Charlotte>Detroit,769.9
+Charlotte>El Paso,1912.5
+Charlotte>Fort Wayne,595.85
+Charlotte>Fresno,2538.05
+Charlotte>Grand Rapids,795.9
+Charlotte>Greensboro,150.3
+Charlotte>Hartford,741.0
+Charlotte>Houston,968.4
+Charlotte>Jacksonville,306.1
+Charlotte>Kansas City,732.4
+Charlotte>Lexington,321.9
+Charlotte>Los Angeles,2428.1
+Charlotte>Louisville,453.5
+Charlotte>Lubbock,1300.6
+Charlotte>Memphis,536.4
+Charlotte>Milwaukee,616.9
+Charlotte>Mobile,532.4000000000001
+Charlotte>Nashville,464.75
+Charlotte>New Orleans,760.8
+Charlotte>New York,673.9
+Charlotte>Oklahoma City,1174.1999999999998
+Charlotte>Philadelphia,670.5999999999999
+Charlotte>Phoenix,2379.5
+Charlotte>Providence,831.5
+Charlotte>Reno,2374.5
+Charlotte>Richmond,428.29999999999995
+Charlotte>San Antonio,1249.5
+Charlotte>San Francisco,2694.3
+Charlotte>Shreveport,765.0
+Charlotte>Tampa,631.4
+Charlotte>Toledo,629.7
+Charlotte>Tucson,2140.3
+Chattanooga>Albany,1226.3
+Chattanooga>Albuquerque,1468.5
+Chattanooga>Allentown,947.55
+Chattanooga>Amarillo,1154.9
+Chattanooga>Atlanta,85.15
+Chattanooga>Austin,985.45
+Chattanooga>Bakersfield,1966.4
+Chattanooga>Baltimore,969.9
+Chattanooga>Baton Rouge,548.2
+Chattanooga>Birmingham,169.9
+Chattanooga>Boston,1163.2
+Chattanooga>Buffalo,763.75
+Chattanooga>Charleston,520.3
+Chattanooga>Chicago,443.8
+Chattanooga>Cincinnati,175.4
+Chattanooga>Columbia,280.65
+Chattanooga>Corpus Christi,813.9
+Chattanooga>Dallas,570.95
+Chattanooga>Dayton,401.8
+Chattanooga>Detroit,721.1
+Chattanooga>El Paso,1549.5500000000002
+Chattanooga>Fort Wayne,518.2
+Chattanooga>Fresno,2175.4
+Chattanooga>Grand Rapids,682.2
+Chattanooga>Green Bay,745.6500000000001
+Chattanooga>Greensboro,308.3
+Chattanooga>Harrisburg,691.3
+Chattanooga>Hartford,1029.75
+Chattanooga>Houston,642.0
+Chattanooga>Indianapolis,300.54999999999995
+Chattanooga>Jackson,376.4
+Chattanooga>Jacksonville,339.7
+Chattanooga>Kansas City,431.95000000000005
+Chattanooga>Las Vegas,1880.2
+Chattanooga>Lexington,220.2
+Chattanooga>Little Rock,348.9
+Chattanooga>Los Angeles,2085.85
+Chattanooga>Louisville,189.5
+Chattanooga>Lubbock,981.3
+Chattanooga>Madison,560.6
+Chattanooga>Memphis,170.0
+Chattanooga>Milwaukee,375.35
+Chattanooga>Mobile,310.1
+Chattanooga>Montgomery,344.7
+Chattanooga>Nashville,81.19999999999999
+Chattanooga>New Orleans,418.35
+Chattanooga>New York,950.5
+Chattanooga>Norfolk,782.2
+Chattanooga>Oklahoma City,828.9
+Chattanooga>Philadelphia,979.9000000000001
+Chattanooga>Phoenix,2032.0
+Chattanooga>Providence,1164.7
+Chattanooga>Raleigh,658.3
+Chattanooga>Reno,2040.7
+Chattanooga>Richmond,726.5
+Chattanooga>Salt Lake City,1736.5
+Chattanooga>San Antonio,903.95
+Chattanooga>San Diego,1977.3000000000002
+Chattanooga>San Francisco,2243.8
+Chattanooga>Savannah,361.20000000000005
+Chattanooga>Shreveport,423.45
+Chattanooga>St. Louis,318.3
+Chattanooga>Syracuse,891.65
+Chattanooga>Tampa,585.25
+Chattanooga>Toledo,579.1
+Chattanooga>Tucson,1786.5
+Chattanooga>Tulsa,547.4
+Chattanooga>Washington,722.3
+Chicago>Albuquerque,1488.5
+Chicago>Amarillo,1281.6
+Chicago>Atlanta,477.15
+Chicago>Baton Rouge,897.8
+Chicago>Birmingham,606.3
+Chicago>Charleston,693.6
+Chicago>Chattanooga,434.2
+Chicago>Cincinnati,281.2
+Chicago>Columbia,550.9000000000001
+Chicago>Corpus Christi,1143.0
+Chicago>Detroit,300.7
+Chicago>El Paso,1620.75
+Chicago>Fort Wayne,134.7
+Chicago>Fresno,2244.4
+Chicago>Grand Rapids,251.85
+Chicago>Green Bay,316.0
+Chicago>Hartford,914.8
+Chicago>Houston,950.7
+Chicago>Kansas City,292.5
+Chicago>Las Vegas,1919.0
+Chicago>Lexington,329.4
+Chicago>Los Angeles,2195.3
+Chicago>Memphis,447.8
+Chicago>Milwaukee,144.4
+Chicago>Mobile,722.25
+Chicago>Montgomery,750.8
+Chicago>Nashville,452.75
+Chicago>New Orleans,739.3
+Chicago>New York,836.85
+Chicago>Oklahoma City,1060.0
+Chicago>Philadelphia,866.4
+Chicago>Phoenix,2149.5
+Chicago>Raleigh,741.1
+Chicago>Richmond,681.55
+Chicago>Salt Lake City,1762.7
+Chicago>San Antonio,1196.1
+Chicago>Shreveport,723.2
+Chicago>Syracuse,650.75
+Chicago>Tampa,1000.4
+Chicago>Toledo,205.7
+Chicago>Tucson,1870.75
+Chicago>Tulsa,769.8
+Cincinnati>Albany,1113.3
+Cincinnati>Albuquerque,1497.65
+Cincinnati>Allentown,859.75
+Cincinnati>Amarillo,1209.6
+Cincinnati>Atlanta,205.35
+Cincinnati>Austin,1075.0
+Cincinnati>Bakersfield,1970.8
+Cincinnati>Baltimore,908.7
+Cincinnati>Baton Rouge,674.0
+Cincinnati>Birmingham,317.75
+Cincinnati>Boston,1106.1
+Cincinnati>Buffalo,647.8
+Cincinnati>Charleston,538.0
+Cincinnati>Charlotte,421.6
+Cincinnati>Chattanooga,174.9
+Cincinnati>Chicago,294.35
+Cincinnati>Columbia,322.8
+Cincinnati>Corpus Christi,932.8
+Cincinnati>Dallas,672.95
+Cincinnati>Dayton,248.55
+Cincinnati>Detroit,562.3
+Cincinnati>El Paso,1582.2
+Cincinnati>Fort Wayne,362.2
+Cincinnati>Fresno,2202.3
+Cincinnati>Grand Rapids,519.9
+Cincinnati>Green Bay,593.2
+Cincinnati>Greensboro,289.0
+Cincinnati>Harrisburg,599.2
+Cincinnati>Hartford,951.2
+Cincinnati>Houston,750.7
+Cincinnati>Indianapolis,191.6
+Cincinnati>Jackson,509.9
+Cincinnati>Jacksonville,459.5
+Cincinnati>Kansas City,348.4
+Cincinnati>Knoxville,105.4
+Cincinnati>Las Vegas,1887.25
+Cincinnati>Lexington,136.9
+Cincinnati>Little Rock,433.0
+Cincinnati>Los Angeles,2137.4
+Cincinnati>Louisville,73.0
+Cincinnati>Lubbock,1055.6
+Cincinnati>Madison,426.65
+Cincinnati>Memphis,241.4
+Cincinnati>Milwaukee,246.7
+Cincinnati>Mobile,464.85
+Cincinnati>Montgomery,482.6
+Cincinnati>Nashville,189.0
+Cincinnati>New Orleans,529.2
+Cincinnati>New York,864.45
+Cincinnati>Norfolk,734.8
+Cincinnati>Oklahoma City,896.8
+Cincinnati>Philadelphia,892.5999999999999
+Cincinnati>Phoenix,2067.3
+Cincinnati>Providence,1103.0
+Cincinnati>Raleigh,636.0
+Cincinnati>Reno,2027.1
+Cincinnati>Richmond,658.7
+Cincinnati>Salt Lake City,1710.1999999999998
+Cincinnati>San Antonio,994.2
+Cincinnati>San Diego,2046.4
+Cincinnati>San Francisco,2264.3500000000004
+Cincinnati>Savannah,422.6
+Cincinnati>Shreveport,536.25
+Cincinnati>St. Louis,234.85
+Cincinnati>Syracuse,769.9
+Cincinnati>Tampa,722.3
+Cincinnati>Toledo,432.0
+Cincinnati>Tucson,1837.3
+Cincinnati>Tulsa,621.0
+Cincinnati>Washington,645.0999999999999
+Columbia>Albany,1071.9
+Columbia>Albuquerque,1730.3
+Columbia>Amarillo,1416.8
+Columbia>Atlanta,213.5
+Columbia>Austin,1211.0
+Columbia>Bakersfield,2223.85
+Columbia>Baltimore,750.5
+Columbia>Baton Rouge,732.7
+Columbia>Birmingham,261.3
+Columbia>Boston,973.8
+Columbia>Buffalo,656.3
+Columbia>Charleston,257.25
+Columbia>Charlotte,138.0
+Columbia>Chattanooga,281.5
+Columbia>Chicago,537.6
+Columbia>Cincinnati,323.29999999999995
+Columbia>Corpus Christi,1000.45
+Columbia>Dallas,789.35
+Columbia>Dayton,467.0
+Columbia>Detroit,750.6
+Columbia>El Paso,1807.95
+Columbia>Fort Wayne,570.7
+Columbia>Fresno,2411.35
+Columbia>Grand Rapids,747.7
+Columbia>Green Bay,839.4
+Columbia>Greensboro,135.0
+Columbia>Harrisburg,545.7
+Columbia>Hartford,833.3
+Columbia>Houston,852.3
+Columbia>Indianapolis,495.65
+Columbia>Jackson,583.8
+Columbia>Jacksonville,245.6
+Columbia>Kansas City,646.0
+Columbia>Knoxville,242.3
+Columbia>Laredo,1226.1
+Columbia>Las Vegas,2113.05
+Columbia>Lexington,236.1
+Columbia>Little Rock,592.4
+Columbia>Los Angeles,2332.7
+Columbia>Louisville,372.2
+Columbia>Lubbock,1199.4
+Columbia>Madison,716.4
+Columbia>Memphis,430.5
+Columbia>Milwaukee,537.8
+Columbia>Mobile,427.1
+Columbia>Montgomery,340.55
+Columbia>Nashville,335.2
+Columbia>New Orleans,628.2
+Columbia>New York,761.5999999999999
+Columbia>Oklahoma City,1061.8
+Columbia>Philadelphia,775.0
+Columbia>Phoenix,2288.6
+Columbia>Providence,939.15
+Columbia>Raleigh,405.70000000000005
+Columbia>Reno,2295.9
+Columbia>Richmond,518.9
+Columbia>Salt Lake City,1981.9
+Columbia>San Antonio,1114.1
+Columbia>San Diego,2326.3500000000004
+Columbia>San Francisco,2534.0
+Columbia>Savannah,123.6
+Columbia>Shreveport,648.0999999999999
+Columbia>St. Louis,534.8
+Columbia>Syracuse,781.8499999999999
+Columbia>Tampa,578.0
+Columbia>Toledo,612.4
+Columbia>Tucson,2034.3
+Columbia>Tulsa,778.8
+Columbia>Washington,542.8
+Corpus Christi>Albany,2021.5
+Corpus Christi>Albuquerque,1087.3
+Corpus Christi>Allentown,1749.8
+Corpus Christi>Amarillo,701.7
+Corpus Christi>Atlanta,841.4
+Corpus Christi>Austin,297.8
+Corpus Christi>Bakersfield,1477.55
+Corpus Christi>Baltimore,1765.6
+Corpus Christi>Baton Rouge,289.3
+Corpus Christi>Birmingham,754.6
+Corpus Christi>Boston,1965.6999999999998
+Corpus Christi>Buffalo,1539.6
+Corpus Christi>Charleston,1211.6
+Corpus Christi>Chattanooga,813.7
+Corpus Christi>Cincinnati,932.2
+Corpus Christi>Columbia,1005.2
+Corpus Christi>Dallas,298.0
+Corpus Christi>Dayton,1155.3
+Corpus Christi>Detroit,1435.95
+Corpus Christi>El Paso,1074.6
+Corpus Christi>Fort Wayne,1247.55
+Corpus Christi>Fresno,1686.5
+Corpus Christi>Grand Rapids,1354.1
+Corpus Christi>Green Bay,1389.4499999999998
+Corpus Christi>Greensboro,1081.4
+Corpus Christi>Harrisburg,1498.9
+Corpus Christi>Hartford,1798.4
+Corpus Christi>Houston,207.9
+Corpus Christi>Indianapolis,957.5
+Corpus Christi>Jacksonville,849.8
+Corpus Christi>Kansas City,935.7
+Corpus Christi>Knoxville,935.4
+Corpus Christi>Las Vegas,1382.8
+Corpus Christi>Lexington,1007.15
+Corpus Christi>Little Rock,535.7
+Corpus Christi>Los Angeles,1462.8
+Corpus Christi>Louisville,913.6
+Corpus Christi>Lubbock,317.9
+Corpus Christi>Madison,1131.5
+Corpus Christi>Memphis,716.3
+Corpus Christi>Milwaukee,1025.1
+Corpus Christi>Mobile,610.25
+Corpus Christi>Montgomery,733.1
+Corpus Christi>Nashville,768.9
+Corpus Christi>New Orleans,429.0
+Corpus Christi>New York,1741.8
+Corpus Christi>Norfolk,1515.8
+Corpus Christi>Oklahoma City,337.0
+Corpus Christi>Philadelphia,1751.1
+Corpus Christi>Phoenix,1416.7
+Corpus Christi>Providence,1904.2
+Corpus Christi>Raleigh,1388.0
+Corpus Christi>Reno,1754.3000000000002
+Corpus Christi>Richmond,1496.9
+Corpus Christi>Salt Lake City,1295.3
+Corpus Christi>San Antonio,206.65
+Corpus Christi>San Diego,1435.5
+Corpus Christi>San Francisco,1826.9
+Corpus Christi>Savannah,1033.05
+Corpus Christi>Shreveport,424.45
+Corpus Christi>St. Louis,895.2
+Corpus Christi>Syracuse,1690.0
+Corpus Christi>Tampa,640.1
+Corpus Christi>Toledo,1308.5
+Corpus Christi>Tucson,1237.9
+Corpus Christi>Tulsa,416.1
+Corpus Christi>Washington,1509.8
+Dallas>Albany,1776.8
+Dallas>Albuquerque,1058.9
+Dallas>Allentown,1490.5
+Dallas>Amarillo,683.7
+Dallas>Atlanta,615.1500000000001
+Dallas>Austin,425.6
+Dallas>Bakersfield,1511.3000000000002
+Dallas>Baltimore,1542.5
+Dallas>Baton Rouge,179.25
+Dallas>Birmingham,537.6
+Dallas>Boston,1733.6
+Dallas>Buffalo,1295.4
+Dallas>Charleston,1011.0
+Dallas>Charlotte,930.0
+Dallas>Chattanooga,576.65
+Dallas>Cincinnati,676.4
+Dallas>Columbia,793.95
+Dallas>Corpus Christi,293.1
+Dallas>Dayton,868.7
+Dallas>Detroit,1162.7
+Dallas>El Paso,1085.1
+Dallas>Fort Wayne,969.25
+Dallas>Fresno,1738.1
+Dallas>Grand Rapids,1068.55
+Dallas>Green Bay,1113.65
+Dallas>Greensboro,869.7
+Dallas>Harrisburg,1254.0
+Dallas>Hartford,1591.5500000000002
+Dallas>Houston,112.3
+Dallas>Indianapolis,653.0
+Dallas>Jackson,253.1
+Dallas>Jacksonville,674.4
+Dallas>Kansas City,661.3499999999999
+Dallas>Knoxville,673.05
+Dallas>Lexington,773.3
+Dallas>Little Rock,267.79999999999995
+Dallas>Los Angeles,1579.3000000000002
+Dallas>Louisville,659.4
+Dallas>Lubbock,426.2
+Dallas>Madison,836.0
+Dallas>Memphis,462.1
+Dallas>Milwaukee,749.5
+Dallas>Mobile,437.6
+Dallas>Montgomery,577.7
+Dallas>Nashville,525.8
+Dallas>New Orleans,190.25
+Dallas>New York,1500.8
+Dallas>Oklahoma City,301.8
+Dallas>Philadelphia,1519.55
+Dallas>Phoenix,1544.3
+Dallas>Providence,1715.9499999999998
+Dallas>Raleigh,1165.0
+Dallas>Reno,1725.2
+Dallas>Richmond,1290.7
+Dallas>Salt Lake City,1295.4499999999998
+Dallas>San Antonio,355.8
+Dallas>San Diego,1535.8
+Dallas>San Francisco,1805.2
+Dallas>Savannah,848.6
+Dallas>Shreveport,170.4
+Dallas>St. Louis,615.2
+Dallas>Syracuse,1429.55
+Dallas>Tampa,595.6
+Dallas>Toledo,1050.4
+Dallas>Tucson,1287.5
+Dallas>Tulsa,159.2
+Dallas>Washington,1276.15
+Dayton>Albany,952.2
+Dayton>Albuquerque,1565.4499999999998
+Dayton>Amarillo,1331.1
+Dayton>Atlanta,421.35
+Dayton>Austin,1266.9
+Dayton>Bakersfield,2071.0
+Dayton>Baltimore,824.5
+Dayton>Baton Rouge,892.25
+Dayton>Birmingham,537.2
+Dayton>Boston,1006.65
+Dayton>Buffalo,467.0
+Dayton>Charleston,608.0
+Dayton>Chattanooga,399.6
+Dayton>Chicago,114.1
+Dayton>Cincinnati,246.6
+Dayton>Columbia,463.8
+Dayton>Corpus Christi,1157.35
+Dayton>Dallas,875.0
+Dayton>Detroit,327.55
+Dayton>El Paso,1679.3
+Dayton>Fort Wayne,134.5
+Dayton>Fresno,2259.0
+Dayton>Grand Rapids,306.1
+Dayton>Green Bay,389.15
+Dayton>Greensboro,381.1
+Dayton>Harrisburg,476.7
+Dayton>Hartford,842.45
+Dayton>Houston,963.4
+Dayton>Indianapolis,250.4
+Dayton>Jacksonville,646.9
+Dayton>Kansas City,361.25
+Dayton>Knoxville,309.25
+Dayton>Laredo,1355.2
+Dayton>Las Vegas,1979.5
+Dayton>Lexington,255.9
+Dayton>Little Rock,634.0999999999999
+Dayton>Los Angeles,2259.0
+Dayton>Louisville,251.2
+Dayton>Lubbock,1252.4
+Dayton>Madison,310.8
+Dayton>Memphis,441.4
+Dayton>Milwaukee,196.6
+Dayton>Mobile,690.4
+Dayton>Montgomery,692.7
+Dayton>Nashville,411.20000000000005
+Dayton>New Orleans,743.45
+Dayton>New York,745.75
+Dayton>Norfolk,668.6
+Dayton>Oklahoma City,1079.9
+Dayton>Philadelphia,799.6
+Dayton>Phoenix,2162.2
+Dayton>Providence,1038.6
+Dayton>Raleigh,641.05
+Dayton>Reno,2048.3
+Dayton>Richmond,578.7
+Dayton>Salt Lake City,1795.4
+Dayton>San Antonio,1197.4
+Dayton>San Diego,2108.9
+Dayton>San Francisco,2303.5
+Dayton>Savannah,557.65
+Dayton>Shreveport,744.9
+Dayton>St. Louis,314.1
+Dayton>Syracuse,593.7
+Dayton>Tampa,942.3
+Dayton>Toledo,201.2
+Dayton>Tucson,1965.55
+Dayton>Tulsa,786.25
+Dayton>Washington,555.25
+Detroit>Albany,758.6
+Detroit>Albuquerque,1735.6
+Detroit>Amarillo,1540.9
+Detroit>Atlanta,731.3
+Detroit>Austin,1542.6
+Detroit>Bakersfield,2211.25
+Detroit>Baltimore,814.45
+Detroit>Baton Rouge,1207.0
+Detroit>Birmingham,851.1
+Detroit>Boston,955.5
+Detroit>Buffalo,376.65
+Detroit>Charleston,826.4
+Detroit>Chattanooga,693.45
+Detroit>Cincinnati,562.95
+Detroit>Columbia,730.25
+Detroit>Corpus Christi,1442.4
+Detroit>Dallas,1156.8
+Detroit>Dayton,327.4
+Detroit>El Paso,1852.6
+Detroit>Fort Wayne,219.05
+Detroit>Fresno,2373.1000000000004
+Detroit>Grand Rapids,142.6
+Detroit>Green Bay,229.1
+Detroit>Greensboro,631.95
+Detroit>Harrisburg,488.65
+Detroit>Hartford,800.3
+Detroit>Houston,1256.2
+Detroit>Indianapolis,518.7
+Detroit>Jackson,1035.9
+Detroit>Jacksonville,940.0
+Detroit>Kansas City,553.45
+Detroit>Las Vegas,2115.95
+Detroit>Lexington,557.2
+Detroit>Little Rock,910.1500000000001
+Detroit>Los Angeles,2410.2
+Detroit>Louisville,575.8
+Detroit>Lubbock,1488.4
+Detroit>Madison,388.0
+Detroit>Memphis,735.6
+Detroit>Milwaukee,442.9
+Detroit>Mobile,999.3
+Detroit>Montgomery,1000.7
+Detroit>Nashville,725.7
+Detroit>New Orleans,1051.7
+Detroit>New York,704.0
+Detroit>Oklahoma City,1332.4
+Detroit>Philadelphia,768.5
+Detroit>Phoenix,2354.3
+Detroit>Providence,1015.7
+Detroit>Raleigh,790.4
+Detroit>Reno,2079.8
+Detroit>Richmond,646.25
+Detroit>Salt Lake City,1942.2
+Detroit>San Antonio,1460.0
+Detroit>San Diego,2335.5
+Detroit>San Francisco,2406.1
+Detroit>Savannah,815.95
+Detroit>Shreveport,1043.3000000000002
+Detroit>St. Louis,567.5
+Detroit>Syracuse,440.8
+Detroit>Tampa,1262.7
+Detroit>Toledo,149.7
+Detroit>Tucson,2117.55
+Detroit>Tulsa,1071.9
+Detroit>Washington,585.7
+El Paso>Albany,2575.3
+El Paso>Albuquerque,189.1
+El Paso>Allentown,2340.4
+El Paso>Amarillo,422.4
+El Paso>Atlanta,1608.15
+El Paso>Austin,810.5
+El Paso>Bakersfield,441.3
+El Paso>Baltimore,2457.5
+El Paso>Baton Rouge,1241.65
+El Paso>Birmingham,1595.3
+El Paso>Boston,2671.1
+El Paso>Buffalo,2118.75
+El Paso>Charleston,2028.3
+El Paso>Charlotte,1964.8
+El Paso>Chattanooga,1553.6
+El Paso>Chicago,1644.35
+El Paso>Cincinnati,1586.0
+El Paso>Columbia,1792.9
+El Paso>Corpus Christi,1068.8
+El Paso>Dallas,1096.2
+El Paso>Dayton,1693.65
+El Paso>Detroit,1830.35
+El Paso>Fort Wayne,1721.1999999999998
+El Paso>Fresno,652.1
+El Paso>Grand Rapids,1707.4
+El Paso>Green Bay,1676.5
+El Paso>Greensboro,1824.95
+El Paso>Harrisburg,2126.3
+El Paso>Hartford,2510.7
+El Paso>Houston,1077.6999999999998
+El Paso>Indianapolis,1458.4499999999998
+El Paso>Jackson,1319.0
+El Paso>Jacksonville,1758.9499999999998
+El Paso>Kansas City,1344.8
+El Paso>Knoxville,1606.0
+El Paso>Las Vegas,342.95
+El Paso>Lexington,1692.25
+El Paso>Little Rock,1217.3
+El Paso>Los Angeles,600.05
+El Paso>Louisville,1541.7
+El Paso>Lubbock,782.2
+El Paso>Madison,1476.5
+El Paso>Memphis,1384.1
+El Paso>Milwaukee,1509.8
+El Paso>Mobile,1507.7
+El Paso>Montgomery,1667.8
+El Paso>Nashville,1494.25
+El Paso>New Orleans,1234.4
+El Paso>New York,2400.6
+El Paso>Norfolk,2269.8500000000004
+El Paso>Oklahoma City,820.2
+El Paso>Philadelphia,2464.4
+El Paso>Phoenix,548.7
+El Paso>Providence,2665.05
+El Paso>Raleigh,2171.5
+El Paso>Reno,759.0
+El Paso>Richmond,2223.2
+El Paso>Salt Lake City,253.5
+El Paso>San Antonio,880.7
+El Paso>San Francisco,790.85
+El Paso>Savannah,1889.25
+El Paso>Shreveport,1223.9
+El Paso>St. Louis,1395.7
+El Paso>Syracuse,2245.5
+El Paso>Tampa,1666.3
+El Paso>Toledo,1791.2
+El Paso>Tucson,299.0
+El Paso>Tulsa,1054.8
+El Paso>Washington,2183.8999999999996
+Fort Wayne>Albany,878.15
+Fort Wayne>Albuquerque,1593.6999999999998
+Fort Wayne>Allentown,730.1
+Fort Wayne>Amarillo,1396.3
+Fort Wayne>Atlanta,541.25
+Fort Wayne>Austin,1340.9499999999998
+Fort Wayne>Bakersfield,2100.5
+Fort Wayne>Baltimore,834.25
+Fort Wayne>Baton Rouge,998.2
+Fort Wayne>Birmingham,647.5
+Fort Wayne>Boston,998.5
+Fort Wayne>Buffalo,419.5
+Fort Wayne>Charleston,694.8499999999999
+Fort Wayne>Charlotte,598.5
+Fort Wayne>Chattanooga,512.75
+Fort Wayne>Chicago,133.9
+Fort Wayne>Cincinnati,362.0
+Fort Wayne>Columbia,564.9
+Fort Wayne>Corpus Christi,1236.65
+Fort Wayne>Dallas,969.5
+Fort Wayne>Dayton,136.95
+Fort Wayne>Detroit,223.3
+Fort Wayne>El Paso,1722.1
+Fort Wayne>Fresno,2277.8
+Fort Wayne>Grand Rapids,196.8
+Fort Wayne>Green Bay,289.9
+Fort Wayne>Greensboro,474.20000000000005
+Fort Wayne>Harrisburg,486.25
+Fort Wayne>Hartford,830.2
+Fort Wayne>Houston,1062.1
+Fort Wayne>Indianapolis,326.9
+Fort Wayne>Jackson,824.1
+Fort Wayne>Jacksonville,770.7
+Fort Wayne>Kansas City,402.4
+Fort Wayne>Laredo,1486.75
+Fort Wayne>Las Vegas,2010.7
+Fort Wayne>Lexington,364.9
+Fort Wayne>Little Rock,727.05
+Fort Wayne>Los Angeles,2281.0
+Fort Wayne>Louisville,364.45
+Fort Wayne>Lubbock,1323.4499999999998
+Fort Wayne>Madison,291.45
+Fort Wayne>Memphis,545.5
+Fort Wayne>Milwaukee,257.0
+Fort Wayne>Mobile,797.75
+Fort Wayne>Montgomery,817.2
+Fort Wayne>Nashville,530.1
+Fort Wayne>New Orleans,851.0
+Fort Wayne>New York,722.5
+Fort Wayne>Norfolk,702.2
+Fort Wayne>Oklahoma City,1151.25
+Fort Wayne>Philadelphia,792.35
+Fort Wayne>Phoenix,2244.6
+Fort Wayne>Providence,1052.65
+Fort Wayne>Raleigh,702.55
+Fort Wayne>Reno,2041.7
+Fort Wayne>Richmond,608.3
+Fort Wayne>Salt Lake City,1810.4
+Fort Wayne>San Antonio,1280.4499999999998
+Fort Wayne>San Diego,2178.55
+Fort Wayne>San Francisco,2321.0
+Fort Wayne>Savannah,661.8
+Fort Wayne>Shreveport,850.4
+Fort Wayne>St. Louis,377.9
+Fort Wayne>Syracuse,531.45
+Fort Wayne>Tampa,1057.8
+Fort Wayne>Toledo,94.55000000000001
+Fort Wayne>Tucson,1986.4
+Fort Wayne>Tulsa,890.45
+Fort Wayne>Washington,559.5
+Fresno>Albany,3123.1499999999996
+Fresno>Albuquerque,723.95
+Fresno>Amarillo,1049.1
+Fresno>Atlanta,2223.1000000000004
+Fresno>Austin,1421.5
+Fresno>Bakersfield,225.3
+Fresno>Baltimore,3033.7
+Fresno>Baton Rouge,1861.1
+Fresno>Birmingham,2188.8
+Fresno>Boston,3242.9
+Fresno>Buffalo,2695.7
+Fresno>Charleston,2676.9
+Fresno>Charlotte,2480.9
+Fresno>Chattanooga,2166.3
+Fresno>Chicago,2149.35
+Fresno>Cincinnati,2189.7
+Fresno>Columbia,2431.05
+Fresno>Corpus Christi,1689.5
+Fresno>Dallas,1750.9
+Fresno>Dayton,2259.2
+Fresno>Detroit,2383.2
+Fresno>El Paso,648.6500000000001
+Fresno>Fort Wayne,2284.0
+Fresno>Grand Rapids,2265.4
+Fresno>Green Bay,2211.1
+Fresno>Greensboro,2456.45
+Fresno>Harrisburg,2716.9
+Fresno>Hartford,3057.6
+Fresno>Houston,1731.8
+Fresno>Indianapolis,2054.95
+Fresno>Jackson,1951.5
+Fresno>Jacksonville,2362.4
+Fresno>Kansas City,1929.8
+Fresno>Knoxville,2232.8
+Fresno>Laredo,1678.5
+Fresno>Las Vegas,323.29999999999995
+Fresno>Lexington,2302.95
+Fresno>Little Rock,1856.8
+Fresno>Los Angeles,440.0
+Fresno>Louisville,2145.0
+Fresno>Lubbock,1391.0
+Fresno>Madison,2028.2
+Fresno>Memphis,2009.5
+Fresno>Milwaukee,2090.6
+Fresno>Mobile,2144.1499999999996
+Fresno>Montgomery,2288.4
+Fresno>Nashville,2109.6
+Fresno>New Orleans,1864.5
+Fresno>New York,2981.4
+Fresno>Norfolk,2907.6499999999996
+Fresno>Oklahoma City,1454.6
+Fresno>Philadelphia,3022.7
+Fresno>Phoenix,459.45
+Fresno>Providence,3289.2
+Fresno>Raleigh,2796.0
+Fresno>Reno,547.0
+Fresno>Richmond,2819.1
+Fresno>Salt Lake City,478.85
+Fresno>San Antonio,1505.3
+Fresno>San Diego,249.5
+Fresno>San Francisco,231.6
+Fresno>Savannah,2512.8
+Fresno>Shreveport,1860.1999999999998
+Fresno>St. Louis,2007.3
+Fresno>Syracuse,2794.95
+Fresno>Tampa,2279.2
+Fresno>Toledo,2362.8
+Fresno>Tucson,502.6
+Fresno>Tulsa,1686.4499999999998
+Fresno>Washington,2783.0
+Grand Rapids>Albany,885.9
+Grand Rapids>Albuquerque,1578.75
+Grand Rapids>Allentown,839.9
+Grand Rapids>Amarillo,1407.1
+Grand Rapids>Atlanta,706.1
+Grand Rapids>Austin,1434.15
+Grand Rapids>Bakersfield,2071.1
+Grand Rapids>Baltimore,935.4
+Grand Rapids>Baton Rouge,1118.7
+Grand Rapids>Birmingham,809.9000000000001
+Grand Rapids>Boston,1071.75
+Grand Rapids>Buffalo,496.15
+Grand Rapids>Charleston,864.05
+Grand Rapids>Charlotte,786.9
+Grand Rapids>Chattanooga,670.9
+Grand Rapids>Chicago,245.1
+Grand Rapids>Cincinnati,521.8
+Grand Rapids>Columbia,747.5
+Grand Rapids>Corpus Christi,1357.5
+Grand Rapids>Dayton,308.79999999999995
+Grand Rapids>Detroit,149.55
+Grand Rapids>El Paso,1720.7
+Grand Rapids>Fort Wayne,196.4
+Grand Rapids>Fresno,2265.0
+Grand Rapids>Green Bay,115.19999999999999
+Grand Rapids>Greensboro,653.75
+Grand Rapids>Harrisburg,584.6
+Grand Rapids>Hartford,918.6
+Grand Rapids>Houston,1167.9
+Grand Rapids>Indianapolis,438.6
+Grand Rapids>Jackson,983.9
+Grand Rapids>Jacksonville,944.95
+Grand Rapids>Kansas City,456.0
+Grand Rapids>Knoxville,607.85
+Grand Rapids>Laredo,1589.6
+Grand Rapids>Las Vegas,1996.9499999999998
+Grand Rapids>Lexington,540.5
+Grand Rapids>Little Rock,841.1
+Grand Rapids>Los Angeles,2300.0
+Grand Rapids>Louisville,518.55
+Grand Rapids>Lubbock,1415.1
+Grand Rapids>Madison,277.6
+Grand Rapids>Memphis,674.7
+Grand Rapids>Milwaukee,350.75
+Grand Rapids>Mobile,959.7
+Grand Rapids>Montgomery,989.35
+Grand Rapids>Nashville,680.0
+Grand Rapids>New Orleans,958.4
+Grand Rapids>New York,807.15
+Grand Rapids>Norfolk,822.55
+Grand Rapids>Oklahoma City,1225.4
+Grand Rapids>Philadelphia,881.8
+Grand Rapids>Phoenix,2236.8
+Grand Rapids>Providence,1130.65
+Grand Rapids>Raleigh,860.5
+Grand Rapids>Reno,1976.4499999999998
+Grand Rapids>Richmond,737.7
+Grand Rapids>Salt Lake City,1826.75
+Grand Rapids>San Antonio,1372.0
+Grand Rapids>San Diego,2119.6
+Grand Rapids>San Francisco,2268.3
+Grand Rapids>Savannah,850.25
+Grand Rapids>Shreveport,964.85
+Grand Rapids>St. Louis,477.7
+Grand Rapids>Syracuse,565.1
+Grand Rapids>Tampa,1212.3
+Grand Rapids>Toledo,179.15
+Grand Rapids>Tucson,1993.95
+Grand Rapids>Tulsa,986.3499999999999
+Grand Rapids>Washington,675.7
+Green Bay>Albany,962.9000000000001
+Green Bay>Albuquerque,1544.0
+Green Bay>Allentown,904.45
+Green Bay>Amarillo,1390.2
+Green Bay>Atlanta,776.9
+Green Bay>Austin,1413.2
+Green Bay>Bakersfield,2012.0
+Green Bay>Baltimore,1037.0
+Green Bay>Baton Rouge,1162.0500000000002
+Green Bay>Birmingham,887.25
+Green Bay>Boston,1175.0
+Green Bay>Buffalo,580.05
+Green Bay>Charleston,953.2
+Green Bay>Chattanooga,742.3
+Green Bay>Chicago,318.6
+Green Bay>Cincinnati,589.75
+Green Bay>Columbia,826.9
+Green Bay>Corpus Christi,1372.2
+Green Bay>Dallas,1094.9499999999998
+Green Bay>Dayton,387.6
+Green Bay>Detroit,226.7
+Green Bay>El Paso,1671.6999999999998
+Green Bay>Fort Wayne,292.79999999999995
+Green Bay>Fresno,2177.1
+Green Bay>Grand Rapids,113.7
+Green Bay>Greensboro,752.7
+Green Bay>Harrisburg,684.6
+Green Bay>Hartford,1013.4
+Green Bay>Houston,1190.3
+Green Bay>Indianapolis,488.4
+Green Bay>Jackson,1053.6
+Green Bay>Jacksonville,1014.8
+Green Bay>Kansas City,470.1
+Green Bay>Knoxville,680.3
+Green Bay>Laredo,1690.8
+Green Bay>Las Vegas,1959.5500000000002
+Green Bay>Lexington,628.8
+Green Bay>Little Rock,870.7
+Green Bay>Los Angeles,2244.6000000000004
+Green Bay>Louisville,575.7
+Green Bay>Lubbock,1409.35
+Green Bay>Madison,263.9
+Green Bay>Memphis,724.6
+Green Bay>Milwaukee,393.5
+Green Bay>Mobile,1011.7
+Green Bay>Montgomery,1058.8
+Green Bay>Nashville,742.3
+Green Bay>New Orleans,1007.2
+Green Bay>New York,901.4
+Green Bay>Norfolk,941.7
+Green Bay>Oklahoma City,1231.9
+Green Bay>Philadelphia,970.45
+Green Bay>Phoenix,2187.0
+Green Bay>Providence,1243.4
+Green Bay>Raleigh,958.6
+Green Bay>Reno,1906.1
+Green Bay>Richmond,827.0
+Green Bay>Salt Lake City,1741.1
+Green Bay>San Antonio,1387.9
+Green Bay>San Diego,2105.9
+Green Bay>San Francisco,2222.6
+Green Bay>Savannah,926.0
+Green Bay>Shreveport,1006.8
+Green Bay>St. Louis,524.7
+Green Bay>Syracuse,642.35
+Green Bay>Tampa,1297.0
+Green Bay>Toledo,274.6
+Green Bay>Tucson,1951.5
+Green Bay>Tulsa,986.5
+Green Bay>Washington,770.1
+Greensboro>Albany,976.7
+Greensboro>Albuquerque,1748.4
+Greensboro>Amarillo,1455.75
+Greensboro>Atlanta,269.5
+Greensboro>Austin,1253.4
+Greensboro>Bakersfield,2261.25
+Greensboro>Baltimore,675.0
+Greensboro>Baton Rouge,807.75
+Greensboro>Birmingham,346.65
+Greensboro>Boston,896.5
+Greensboro>Buffalo,551.3
+Greensboro>Charleston,267.9
+Greensboro>Charlotte,151.25
+Greensboro>Chattanooga,314.7
+Greensboro>Chicago,470.8
+Greensboro>Cincinnati,295.79999999999995
+Greensboro>Columbia,131.6
+Greensboro>Corpus Christi,1084.5
+Greensboro>Dallas,866.1
+Greensboro>Dayton,376.35
+Greensboro>Detroit,637.5
+Greensboro>El Paso,1824.0
+Greensboro>Fort Wayne,469.95
+Greensboro>Fresno,2455.7
+Greensboro>Grand Rapids,655.2
+Greensboro>Green Bay,749.05
+Greensboro>Harrisburg,441.7
+Greensboro>Hartford,745.2
+Greensboro>Houston,928.1
+Greensboro>Indianapolis,451.6
+Greensboro>Jacksonville,355.7
+Greensboro>Kansas City,615.8
+Greensboro>Knoxville,223.2
+Greensboro>Las Vegas,2169.5
+Greensboro>Lexington,182.5
+Greensboro>Little Rock,644.7
+Greensboro>Los Angeles,2371.9
+Greensboro>Louisville,337.7
+Greensboro>Lubbock,1254.4
+Greensboro>Madison,647.1500000000001
+Greensboro>Memphis,457.15
+Greensboro>Milwaukee,480.2
+Greensboro>Mobile,513.45
+Greensboro>Montgomery,449.0
+Greensboro>Nashville,370.04999999999995
+Greensboro>New Orleans,697.6
+Greensboro>New York,671.8
+Greensboro>Norfolk,473.1
+Greensboro>Oklahoma City,1113.8
+Greensboro>Philadelphia,693.9
+Greensboro>Phoenix,2312.3
+Greensboro>Providence,876.9
+Greensboro>Raleigh,367.7
+Greensboro>Reno,2296.7
+Greensboro>Richmond,439.15
+Greensboro>Salt Lake City,2007.4
+Greensboro>San Antonio,1192.0
+Greensboro>San Diego,2269.1
+Greensboro>San Francisco,2523.9
+Greensboro>Savannah,214.6
+Greensboro>Shreveport,704.4
+Greensboro>St. Louis,501.7
+Greensboro>Syracuse,671.1
+Greensboro>Tampa,695.4
+Greensboro>Toledo,514.7
+Greensboro>Tucson,2075.6
+Greensboro>Tulsa,831.45
+Greensboro>Washington,456.35
+Harrisburg>Albany,558.5
+Harrisburg>Albuquerque,2019.9
+Harrisburg>Amarillo,1780.2
+Harrisburg>Atlanta,669.6
+Harrisburg>Austin,1645.65
+Harrisburg>Bakersfield,2540.05
+Harrisburg>Baltimore,373.20000000000005
+Harrisburg>Baton Rouge,1213.7
+Harrisburg>Birmingham,754.8499999999999
+Harrisburg>Boston,549.0999999999999
+Harrisburg>Buffalo,174.75
+Harrisburg>Charleston,483.0
+Harrisburg>Charlotte,497.3
+Harrisburg>Chattanooga,702.7
+Harrisburg>Cincinnati,591.6
+Harrisburg>Columbia,534.5
+Harrisburg>Corpus Christi,1479.85
+Harrisburg>Dallas,1251.9
+Harrisburg>Dayton,486.5
+Harrisburg>Detroit,480.3
+Harrisburg>El Paso,2148.3
+Harrisburg>Fort Wayne,478.7
+Harrisburg>Fresno,2731.1
+Harrisburg>Grand Rapids,592.7
+Harrisburg>Green Bay,688.4000000000001
+Harrisburg>Greensboro,431.9
+Harrisburg>Hartford,382.1
+Harrisburg>Houston,1313.15
+Harrisburg>Indianapolis,686.4
+Harrisburg>Jacksonville,765.7
+Harrisburg>Kansas City,817.7
+Harrisburg>Las Vegas,2432.05
+Harrisburg>Lexington,501.8
+Harrisburg>Little Rock,1014.75
+Harrisburg>Los Angeles,2656.0
+Harrisburg>Louisville,634.0
+Harrisburg>Lubbock,1631.1
+Harrisburg>Madison,762.3
+Harrisburg>Memphis,813.95
+Harrisburg>Milwaukee,653.15
+Harrisburg>Mobile,938.8
+Harrisburg>Montgomery,869.3
+Harrisburg>Nashville,745.3
+Harrisburg>New Orleans,1090.9
+Harrisburg>New York,283.45
+Harrisburg>Norfolk,273.4
+Harrisburg>Oklahoma City,1484.5
+Harrisburg>Philadelphia,334.6
+Harrisburg>Phoenix,2639.0
+Harrisburg>Providence,576.9
+Harrisburg>Raleigh,372.6
+Harrisburg>Reno,2501.9
+Harrisburg>Richmond,174.1
+Harrisburg>Salt Lake City,2272.55
+Harrisburg>San Antonio,1568.15
+Harrisburg>San Diego,2574.4
+Harrisburg>San Francisco,2788.15
+Harrisburg>Savannah,580.3
+Harrisburg>Shreveport,1102.4
+Harrisburg>St. Louis,757.3
+Harrisburg>Syracuse,276.0
+Harrisburg>Tampa,1090.65
+Harrisburg>Toledo,448.9
+Harrisburg>Tucson,2391.05
+Harrisburg>Tulsa,1190.5
+Harrisburg>Washington,118.3
+Hartford>Albany,378.29999999999995
+Hartford>Albuquerque,2389.05
+Hartford>Allentown,120.44999999999999
+Hartford>Amarillo,2127.4
+Hartford>Atlanta,988.5
+Hartford>Austin,1984.1
+Hartford>Bakersfield,2877.1
+Hartford>Baltimore,135.0
+Hartford>Baton Rouge,1527.3
+Hartford>Birmingham,1074.1
+Hartford>Boston,185.3
+Hartford>Buffalo,442.85
+Hartford>Charleston,672.6
+Hartford>Charlotte,732.2
+Hartford>Chattanooga,1030.2
+Hartford>Cincinnati,960.9
+Hartford>Columbia,829.6
+Hartford>Corpus Christi,1797.4
+Hartford>Dallas,1573.6
+Hartford>Dayton,848.2
+Hartford>Detroit,798.8
+Hartford>El Paso,2495.25
+Hartford>Fort Wayne,832.9
+Hartford>Fresno,3081.55
+Hartford>Grand Rapids,914.7
+Hartford>Green Bay,1017.95
+Hartford>Greensboro,744.3
+Hartford>Harrisburg,387.85
+Hartford>Houston,1652.75
+Hartford>Indianapolis,1051.1
+Hartford>Jackson,1375.5
+Hartford>Jacksonville,1015.35
+Hartford>Kansas City,1189.3
+Hartford>Knoxville,932.1
+Hartford>Laredo,2042.3
+Hartford>Las Vegas,2793.45
+Hartford>Lexington,855.0
+Hartford>Little Rock,1364.6
+Hartford>Los Angeles,3050.25
+Hartford>Louisville,989.0
+Hartford>Lubbock,1980.2
+Hartford>Madison,1098.2
+Hartford>Memphis,1166.5
+Hartford>Milwaukee,1022.5
+Hartford>Mobile,1227.9
+Hartford>Montgomery,1131.1999999999998
+Hartford>Nashville,1088.9
+Hartford>New Orleans,1422.4
+Hartford>New York,124.75
+Hartford>Norfolk,311.3
+Hartford>Oklahoma City,1829.9
+Hartford>Philadelphia,72.85
+Hartford>Phoenix,2990.2
+Hartford>Providence,264.5
+Hartford>Raleigh,492.8
+Hartford>Reno,2837.2
+Hartford>Richmond,331.6
+Hartford>Salt Lake City,2619.5
+Hartford>San Antonio,1909.4
+Hartford>San Diego,3007.2
+Hartford>San Francisco,3155.7
+Hartford>Savannah,817.75
+Hartford>Shreveport,1435.8
+Hartford>St. Louis,1122.65
+Hartford>Syracuse,405.9
+Hartford>Tampa,1330.7
+Hartford>Toledo,788.85
+Hartford>Tucson,2758.8
+Hartford>Tulsa,1548.1
+Hartford>Washington,324.9
+Houston>Albany,1820.8
+Houston>Albuquerque,1078.8
+Houston>Allentown,1578.3
+Houston>Amarillo,703.4
+Houston>Atlanta,684.7
+Houston>Austin,385.8
+Houston>Bakersfield,1512.9
+Houston>Baltimore,1579.5
+Houston>Baton Rouge,166.25
+Houston>Birmingham,609.75
+Houston>Boston,1790.6
+Houston>Buffalo,1375.5
+Houston>Charleston,1073.5
+Houston>Charlotte,955.2
+Houston>Chattanooga,646.05
+Houston>Chicago,958.85
+Houston>Cincinnati,756.3
+Houston>Columbia,858.7
+Houston>Corpus Christi,203.1
+Houston>Dallas,112.0
+Houston>Dayton,964.8
+Houston>Detroit,1240.5
+Houston>El Paso,1102.85
+Houston>Fort Wayne,1057.8000000000002
+Houston>Fresno,1711.9
+Houston>Grand Rapids,1165.4
+Houston>Green Bay,1196.6
+Houston>Greensboro,926.1
+Houston>Harrisburg,1307.4
+Houston>Hartford,1643.75
+Houston>Indianapolis,754.2
+Houston>Jackson,296.45000000000005
+Houston>Jacksonville,723.75
+Houston>Kansas City,754.45
+Houston>Knoxville,734.4
+Houston>Laredo,464.5
+Houston>Las Vegas,1442.6
+Houston>Lexington,834.6500000000001
+Houston>Little Rock,361.5
+Houston>Los Angeles,1549.35
+Houston>Louisville,746.0
+Houston>Lubbock,376.04999999999995
+Houston>Madison,962.25
+Houston>Memphis,538.1
+Houston>Milwaukee,836.3
+Houston>Mobile,470.3
+Houston>Montgomery,611.8499999999999
+Houston>Nashville,604.3
+Houston>New Orleans,242.7
+Houston>New York,1562.4
+Houston>Norfolk,1344.2
+Houston>Oklahoma City,297.4
+Houston>Philadelphia,1582.35
+Houston>Phoenix,1485.0
+Houston>Providence,1745.4499999999998
+Houston>Raleigh,1244.3
+Houston>Reno,1709.9
+Houston>Richmond,1336.4
+Houston>Salt Lake City,1300.7
+Houston>San Antonio,291.15
+Houston>San Francisco,1856.1
+Houston>Savannah,885.5
+Houston>Shreveport,234.2
+Houston>St. Louis,707.55
+Houston>Syracuse,1500.6
+Houston>Tampa,588.8
+Houston>Toledo,1132.9
+Houston>Tucson,1280.6
+Houston>Tulsa,238.1
+Houston>Washington,1345.9
+Indianapolis>Albany,1161.6
+Indianapolis>Albuquerque,1371.95
+Indianapolis>Allentown,938.95
+Indianapolis>Amarillo,1104.75
+Indianapolis>Atlanta,360.2
+Indianapolis>Austin,1042.8
+Indianapolis>Bakersfield,1869.7
+Indianapolis>Baltimore,1034.6
+Indianapolis>Baton Rouge,708.5
+Indianapolis>Birmingham,458.8
+Indianapolis>Boston,1224.5
+Indianapolis>Buffalo,698.2
+Indianapolis>Charleston,700.6500000000001
+Indianapolis>Chattanooga,305.4
+Indianapolis>Chicago,207.5
+Indianapolis>Cincinnati,189.7
+Indianapolis>Columbia,493.6
+Indianapolis>Corpus Christi,939.1
+Indianapolis>Dallas,666.0
+Indianapolis>Dayton,252.6
+Indianapolis>Detroit,517.3
+Indianapolis>El Paso,1459.8
+Indianapolis>Fort Wayne,329.9
+Indianapolis>Fresno,2067.85
+Indianapolis>Grand Rapids,445.1
+Indianapolis>Green Bay,491.1
+Indianapolis>Greensboro,454.5
+Indianapolis>Harrisburg,696.4
+Indianapolis>Hartford,1048.3000000000002
+Indianapolis>Houston,763.6
+Indianapolis>Jackson,556.3
+Indianapolis>Jacksonville,614.3
+Indianapolis>Kansas City,178.5
+Indianapolis>Laredo,1165.8
+Indianapolis>Las Vegas,1730.4499999999998
+Indianapolis>Lexington,296.3
+Indianapolis>Little Rock,417.7
+Indianapolis>Los Angeles,2033.1
+Indianapolis>Louisville,147.45
+Indianapolis>Lubbock,1017.75
+Indianapolis>Madison,278.65
+Indianapolis>Memphis,262.3
+Indianapolis>Milwaukee,105.2
+Indianapolis>Mobile,558.0
+Indianapolis>Montgomery,623.8
+Indianapolis>Nashville,282.7
+Indianapolis>New Orleans,556.4
+Indianapolis>New York,933.15
+Indianapolis>Norfolk,842.0999999999999
+Indianapolis>Oklahoma City,844.8
+Indianapolis>Philadelphia,998.65
+Indianapolis>Phoenix,1956.7
+Indianapolis>Providence,1237.6
+Indianapolis>Raleigh,783.7
+Indianapolis>Reno,1860.0
+Indianapolis>Richmond,778.5
+Indianapolis>Salt Lake City,1587.2
+Indianapolis>San Antonio,970.2
+Indianapolis>San Diego,1951.9
+Indianapolis>San Francisco,2120.7
+Indianapolis>Savannah,596.5
+Indianapolis>Shreveport,544.8
+Indianapolis>St. Louis,92.1
+Indianapolis>Syracuse,816.8
+Indianapolis>Tampa,841.6
+Indianapolis>Toledo,402.0
+Indianapolis>Tucson,1734.2
+Indianapolis>Tulsa,573.45
+Indianapolis>Washington,760.5
+Jackson>Albany,1616.3
+Jackson>Albuquerque,1283.75
+Jackson>Amarillo,943.75
+Jackson>Atlanta,400.7
+Jackson>Bakersfield,1735.1
+Jackson>Baton Rouge,189.9
+Jackson>Birmingham,324.0
+Jackson>Boston,1536.4
+Jackson>Buffalo,1107.95
+Jackson>Chattanooga,391.1
+Jackson>Cincinnati,495.75
+Jackson>Columbia,572.1
+Jackson>Corpus Christi,458.45
+Jackson>Dallas,256.5
+Jackson>Dayton,733.5
+Jackson>Detroit,1037.2
+Jackson>El Paso,1336.4499999999998
+Jackson>Fort Wayne,852.05
+Jackson>Fresno,1968.4
+Jackson>Grand Rapids,972.15
+Jackson>Green Bay,1021.75
+Jackson>Greensboro,628.4
+Jackson>Harrisburg,1051.6
+Jackson>Hartford,1359.8
+Jackson>Houston,295.5
+Jackson>Indianapolis,555.8
+Jackson>Kansas City,591.9
+Jackson>Lexington,575.7
+Jackson>Los Angeles,1793.7
+Jackson>Louisville,505.9
+Jackson>Lubbock,644.4
+Jackson>Madison,791.2
+Jackson>Memphis,318.20000000000005
+Jackson>Milwaukee,650.55
+Jackson>Mobile,207.9
+Jackson>Nashville,327.65
+Jackson>New Orleans,106.8
+Jackson>New York,1317.2
+Jackson>Oklahoma City,541.5
+Jackson>Philadelphia,1310.7
+Jackson>Phoenix,1787.45
+Jackson>Providence,1535.4
+Jackson>Reno,1881.2
+Jackson>Richmond,1058.5
+Jackson>San Antonio,580.0
+Jackson>Savannah,614.25
+Jackson>Shreveport,120.05000000000001
+Jackson>Tampa,405.8
+Jackson>Toledo,893.55
+Jackson>Tucson,1529.15
+Jackson>Tulsa,308.8
+Jacksonville>Albany,1297.2
+Jacksonville>Albuquerque,1719.25
+Jacksonville>Allentown,953.6
+Jacksonville>Amarillo,1361.3
+Jacksonville>Atlanta,277.55
+Jacksonville>Austin,1070.5500000000002
+Jacksonville>Bakersfield,2173.8999999999996
+Jacksonville>Baltimore,926.4
+Jacksonville>Baton Rouge,588.2
+Jacksonville>Birmingham,212.5
+Jacksonville>Boston,1141.6999999999998
+Jacksonville>Buffalo,876.1
+Jacksonville>Charleston,380.8
+Jacksonville>Charlotte,318.7
+Jacksonville>Chattanooga,334.45000000000005
+Jacksonville>Cincinnati,457.3
+Jacksonville>Columbia,246.8
+Jacksonville>Corpus Christi,853.2
+Jacksonville>Dallas,678.3499999999999
+Jacksonville>Dayton,661.0
+Jacksonville>Detroit,944.25
+Jacksonville>El Paso,1742.3
+Jacksonville>Fort Wayne,765.35
+Jacksonville>Fresno,2387.8500000000004
+Jacksonville>Grand Rapids,938.4
+Jacksonville>Green Bay,1018.5
+Jacksonville>Greensboro,355.7
+Jacksonville>Harrisburg,764.9000000000001
+Jacksonville>Hartford,1022.3
+Jacksonville>Houston,731.3
+Jacksonville>Indianapolis,617.6
+Jacksonville>Jackson,457.9
+Jacksonville>Kansas City,750.9
+Jacksonville>Knoxville,376.0
+Jacksonville>Las Vegas,2096.8999999999996
+Jacksonville>Lexington,414.7
+Jacksonville>Little Rock,551.2
+Jacksonville>Los Angeles,2251.7
+Jacksonville>Louisville,489.3
+Jacksonville>Lubbock,1089.4
+Jacksonville>Madison,866.1
+Jacksonville>Memphis,464.5
+Jacksonville>Milwaukee,684.1
+Jacksonville>Mobile,269.29999999999995
+Jacksonville>Montgomery,138.9
+Jacksonville>Nashville,375.45000000000005
+Jacksonville>New Orleans,539.5999999999999
+Jacksonville>New York,953.4
+Jacksonville>Norfolk,727.35
+Jacksonville>Oklahoma City,971.5
+Jacksonville>Philadelphia,974.1
+Jacksonville>Phoenix,2191.9
+Jacksonville>Providence,1098.5
+Jacksonville>Raleigh,555.95
+Jacksonville>Reno,2304.8
+Jacksonville>Richmond,716.6
+Jacksonville>Salt Lake City,1935.0
+Jacksonville>San Antonio,992.1
+Jacksonville>San Diego,2224.3
+Jacksonville>San Francisco,2494.2
+Jacksonville>Savannah,208.8
+Jacksonville>Shreveport,544.65
+Jacksonville>St. Louis,645.6
+Jacksonville>Syracuse,1009.5999999999999
+Jacksonville>Tampa,353.5
+Jacksonville>Toledo,816.3
+Jacksonville>Tucson,1950.0
+Jacksonville>Tulsa,715.8
+Jacksonville>Washington,745.7
+Kansas City>Albany,1265.5
+Kansas City>Albuquerque,1238.6
+Kansas City>Allentown,1117.4
+Kansas City>Amarillo,1004.55
+Kansas City>Atlanta,498.0
+Kansas City>Austin,997.65
+Kansas City>Bakersfield,1726.25
+Kansas City>Baltimore,1164.55
+Kansas City>Baton Rouge,737.9
+Kansas City>Birmingham,572.7
+Kansas City>Boston,1348.9
+Kansas City>Buffalo,802.2
+Kansas City>Charleston,860.5
+Kansas City>Charlotte,724.4
+Kansas City>Chattanooga,433.1
+Kansas City>Chicago,292.6
+Kansas City>Cincinnati,347.7
+Kansas City>Columbia,649.3
+Kansas City>Corpus Christi,939.1
+Kansas City>Dallas,657.95
+Kansas City>Dayton,360.0
+Kansas City>Detroit,560.1
+Kansas City>El Paso,1338.25
+Kansas City>Fort Wayne,402.2
+Kansas City>Fresno,1924.5
+Kansas City>Grand Rapids,456.5
+Kansas City>Green Bay,466.0
+Kansas City>Greensboro,616.05
+Kansas City>Harrisburg,817.6
+Kansas City>Hartford,1188.4
+Kansas City>Houston,747.45
+Kansas City>Indianapolis,182.39999999999998
+Kansas City>Jackson,629.8
+Kansas City>Jacksonville,760.2
+Kansas City>Knoxville,433.5
+Kansas City>Las Vegas,1643.05
+Kansas City>Lexington,450.6
+Kansas City>Little Rock,430.9
+Kansas City>Los Angeles,1919.8
+Kansas City>Louisville,290.6
+Kansas City>Lubbock,979.35
+Kansas City>Madison,215.8
+Kansas City>Memphis,342.95000000000005
+Kansas City>Milwaukee,185.9
+Kansas City>Mobile,655.6
+Kansas City>Montgomery,739.6
+Kansas City>Nashville,400.9
+Kansas City>New Orleans,577.3
+Kansas City>New York,1082.0
+Kansas City>Norfolk,981.0
+Kansas City>Oklahoma City,788.9
+Kansas City>Philadelphia,1140.4
+Kansas City>Phoenix,1850.3
+Kansas City>Providence,1387.7
+Kansas City>Raleigh,941.3
+Kansas City>Reno,1702.35
+Kansas City>Richmond,921.4
+Kansas City>Salt Lake City,1465.0
+Kansas City>San Antonio,947.4000000000001
+Kansas City>San Diego,1798.1
+Kansas City>San Francisco,1972.25
+Kansas City>Savannah,752.7
+Kansas City>Shreveport,573.1
+Kansas City>St. Louis,130.7
+Kansas City>Syracuse,918.15
+Kansas City>Tampa,944.85
+Kansas City>Toledo,469.4
+Kansas City>Tucson,1610.25
+Kansas City>Tulsa,543.75
+Kansas City>Washington,890.5999999999999
+Knoxville>Albany,1131.3000000000002
+Knoxville>Amarillo,1235.0
+Knoxville>Austin,1070.1
+Knoxville>Bakersfield,1989.8
+Knoxville>Baltimore,902.2
+Knoxville>Baton Rouge,656.1
+Knoxville>Charleston,462.5
+Knoxville>Chattanooga,131.25
+Knoxville>Cincinnati,104.55000000000001
+Knoxville>Columbia,240.55
+Knoxville>Corpus Christi,926.3
+Knoxville>Detroit,622.3
+Knoxville>El Paso,1621.8
+Knoxville>Fort Wayne,419.3
+Knoxville>Fresno,2277.25
+Knoxville>Grand Rapids,596.4
+Knoxville>Harrisburg,587.0
+Knoxville>Hartford,916.5999999999999
+Knoxville>Houston,738.05
+Knoxville>Indianapolis,274.05
+Knoxville>Jacksonville,377.0
+Knoxville>Kansas City,420.4
+Knoxville>Little Rock,452.20000000000005
+Knoxville>Los Angeles,2143.15
+Knoxville>Louisville,143.75
+Knoxville>Lubbock,1076.1
+Knoxville>Memphis,256.75
+Knoxville>Milwaukee,337.8
+Knoxville>Mobile,405.7
+Knoxville>Montgomery,400.4
+Knoxville>Nashville,175.95
+Knoxville>New Orleans,524.25
+Knoxville>New York,861.8
+Knoxville>Oklahoma City,925.0
+Knoxville>Philadelphia,859.6
+Knoxville>Phoenix,2136.4
+Knoxville>Raleigh,575.9000000000001
+Knoxville>Reno,2062.9
+Knoxville>Richmond,623.65
+Knoxville>Salt Lake City,1783.5
+Knoxville>San Antonio,1002.45
+Knoxville>Shreveport,526.3
+Knoxville>Tampa,645.3
+Knoxville>Toledo,487.20000000000005
+Knoxville>Tucson,1882.6
+Knoxville>Tulsa,626.5
+Laredo>Albany,2241.4
+Laredo>Albuquerque,1209.6
+Laredo>Amarillo,801.1
+Laredo>Atlanta,1076.75
+Laredo>Austin,374.0
+Laredo>Bakersfield,1486.6
+Laredo>Baltimore,1924.5
+Laredo>Boston,2184.8500000000004
+Laredo>Buffalo,1804.0
+Laredo>Charleston,1426.8
+Laredo>Chattanooga,1060.9
+Laredo>Cincinnati,1197.5
+Laredo>Columbia,1225.6
+Laredo>Dayton,1381.6
+Laredo>Detroit,1715.6
+Laredo>El Paso,1136.8
+Laredo>Fort Wayne,1502.7
+Laredo>Fresno,1720.7
+Laredo>Grand Rapids,1627.35
+Laredo>Greensboro,1308.8
+Laredo>Harrisburg,1736.7
+Laredo>Indianapolis,1203.2
+Laredo>Jacksonville,1035.4
+Laredo>Little Rock,813.2
+Laredo>Los Angeles,1383.5
+Laredo>Louisville,1189.9
+Laredo>Lubbock,413.3
+Laredo>Madison,1415.2
+Laredo>Memphis,974.0
+Laredo>Milwaukee,1297.75
+Laredo>Mobile,808.5
+Laredo>Montgomery,932.1
+Laredo>Nashville,1017.3
+Laredo>New Orleans,681.85
+Laredo>Oklahoma City,539.3
+Laredo>Philadelphia,1917.1
+Laredo>Phoenix,1347.8
+Laredo>Richmond,1719.4
+Laredo>Salt Lake City,1370.6
+Laredo>San Antonio,352.25
+Laredo>San Francisco,1874.5
+Laredo>Savannah,1235.6999999999998
+Laredo>Shreveport,686.5
+Laredo>Syracuse,1924.3
+Laredo>Tampa,772.5
+Laredo>Tucson,1224.1
+Las Vegas>Albany,2882.8
+Las Vegas>Albuquerque,427.4
+Las Vegas>Amarillo,744.3
+Las Vegas>Atlanta,1936.5
+Las Vegas>Austin,1135.0
+Las Vegas>Bakersfield,111.7
+Las Vegas>Baltimore,2785.0
+Las Vegas>Baton Rouge,1556.3
+Las Vegas>Birmingham,1929.5
+Las Vegas>Boston,2965.7
+Las Vegas>Buffalo,2424.0
+Las Vegas>Charleston,2344.5
+Las Vegas>Chattanooga,1873.0
+Las Vegas>Cincinnati,1900.9
+Las Vegas>Columbia,2130.7
+Las Vegas>Corpus Christi,1417.6
+Las Vegas>Dallas,1440.4
+Las Vegas>Dayton,1984.0
+Las Vegas>Detroit,2125.1
+Las Vegas>El Paso,347.6
+Las Vegas>Fort Wayne,1991.0
+Las Vegas>Fresno,321.35
+Las Vegas>Grand Rapids,1989.15
+Las Vegas>Green Bay,1938.55
+Las Vegas>Greensboro,2172.75
+Las Vegas>Harrisburg,2440.2
+Las Vegas>Hartford,2802.0
+Las Vegas>Houston,1431.6
+Las Vegas>Indianapolis,1777.1
+Las Vegas>Jacksonville,2096.0
+Las Vegas>Kansas City,1641.15
+Las Vegas>Laredo,1418.3
+Las Vegas>Lexington,2016.8
+Las Vegas>Little Rock,1559.0
+Las Vegas>Los Angeles,405.7
+Las Vegas>Louisville,1859.75
+Las Vegas>Lubbock,1106.4
+Las Vegas>Madison,1759.2
+Las Vegas>Memphis,1719.6999999999998
+Las Vegas>Milwaukee,1806.8
+Las Vegas>Mobile,1834.3
+Las Vegas>Montgomery,1975.9
+Las Vegas>Nashville,1828.85
+Las Vegas>New Orleans,1532.0
+Las Vegas>New York,2702.25
+Las Vegas>Norfolk,2548.5
+Las Vegas>Oklahoma City,1137.7
+Las Vegas>Philadelphia,2758.2
+Las Vegas>Phoenix,382.3
+Las Vegas>Providence,2941.0
+Las Vegas>Raleigh,2509.0
+Las Vegas>Reno,562.0
+Las Vegas>Richmond,2532.25
+Las Vegas>Salt Lake City,216.8
+Las Vegas>San Antonio,1215.8000000000002
+Las Vegas>San Francisco,475.2
+Las Vegas>Savannah,2202.1
+Las Vegas>Shreveport,1562.9
+Las Vegas>St. Louis,1688.1
+Las Vegas>Syracuse,2518.25
+Las Vegas>Tampa,2008.4
+Las Vegas>Toledo,2076.9
+Las Vegas>Tucson,250.9
+Las Vegas>Tulsa,1371.3
+Las Vegas>Washington,2475.1
+Lexington>Albany,1035.1
+Lexington>Albuquerque,1589.65
+Lexington>Allentown,784.7
+Lexington>Amarillo,1315.1
+Lexington>Atlanta,207.85
+Lexington>Austin,1174.65
+Lexington>Bakersfield,2095.85
+Lexington>Baltimore,793.7
+Lexington>Baton Rouge,751.2
+Lexington>Birmingham,316.4
+Lexington>Boston,1006.5
+Lexington>Buffalo,568.4000000000001
+Lexington>Charleston,431.8
+Lexington>Chattanooga,216.0
+Lexington>Chicago,333.3
+Lexington>Cincinnati,132.5
+Lexington>Columbia,240.5
+Lexington>Corpus Christi,1008.5
+Lexington>Dallas,753.2
+Lexington>Dayton,252.3
+Lexington>Detroit,545.2
+Lexington>El Paso,1699.8000000000002
+Lexington>Fort Wayne,362.65
+Lexington>Fresno,2299.2
+Lexington>Grand Rapids,542.4
+Lexington>Green Bay,617.5
+Lexington>Greensboro,184.64999999999998
+Lexington>Harrisburg,499.95
+Lexington>Hartford,849.55
+Lexington>Houston,835.0
+Lexington>Indianapolis,294.6
+Lexington>Jackson,570.5999999999999
+Lexington>Jacksonville,416.1
+Lexington>Kansas City,448.9
+Lexington>Laredo,1254.6
+Lexington>Las Vegas,2010.8
+Lexington>Little Rock,525.3
+Lexington>Los Angeles,2233.45
+Lexington>Louisville,179.25
+Lexington>Lubbock,1158.85
+Lexington>Madison,504.4
+Lexington>Memphis,333.4
+Lexington>Milwaukee,321.45
+Lexington>Mobile,485.79999999999995
+Lexington>Montgomery,475.9
+Lexington>Nashville,263.2
+Lexington>New Orleans,612.3
+Lexington>New York,759.0
+Lexington>Norfolk,614.6
+Lexington>Oklahoma City,1006.9
+Lexington>Philadelphia,798.6
+Lexington>Phoenix,2179.0
+Lexington>Providence,1015.95
+Lexington>Raleigh,522.55
+Lexington>Reno,2121.5
+Lexington>Richmond,547.5
+Lexington>Salt Lake City,1849.55
+Lexington>San Antonio,1091.9
+Lexington>San Diego,2148.1
+Lexington>San Francisco,2384.2
+Lexington>Savannah,341.9
+Lexington>Shreveport,625.5
+Lexington>St. Louis,352.2
+Lexington>Syracuse,703.05
+Lexington>Tampa,726.4
+Lexington>Toledo,415.6
+Lexington>Tucson,1948.1
+Lexington>Tulsa,722.35
+Lexington>Washington,548.7
+Little Rock>Albany,1532.1
+Little Rock>Albuquerque,1174.9
+Little Rock>Allentown,1291.3
+Little Rock>Amarillo,846.4
+Little Rock>Atlanta,407.4
+Little Rock>Austin,661.3
+Little Rock>Bakersfield,1667.4
+Little Rock>Baltimore,1273.6
+Little Rock>Baton Rouge,324.1
+Little Rock>Birmingham,385.75
+Little Rock>Boston,1511.25
+Little Rock>Buffalo,1052.4
+Little Rock>Charleston,832.8
+Little Rock>Charlotte,712.8499999999999
+Little Rock>Chattanooga,347.8
+Little Rock>Chicago,644.4
+Little Rock>Cincinnati,434.5
+Little Rock>Columbia,604.3
+Little Rock>Corpus Christi,535.95
+Little Rock>Dallas,270.04999999999995
+Little Rock>Dayton,618.0
+Little Rock>Detroit,910.8
+Little Rock>El Paso,1236.8000000000002
+Little Rock>Fort Wayne,723.8
+Little Rock>Fresno,1852.35
+Little Rock>Grand Rapids,834.5
+Little Rock>Green Bay,864.4
+Little Rock>Greensboro,626.0
+Little Rock>Harrisburg,1010.2
+Little Rock>Hartford,1356.1
+Little Rock>Houston,358.79999999999995
+Little Rock>Indianapolis,414.3
+Little Rock>Jacksonville,563.75
+Little Rock>Kansas City,430.2
+Little Rock>Laredo,818.0
+Little Rock>Las Vegas,1549.3
+Little Rock>Lexington,522.6
+Little Rock>Los Angeles,1744.8
+Little Rock>Louisville,409.05
+Little Rock>Lubbock,661.9
+Little Rock>Madison,635.1
+Little Rock>Memphis,214.35
+Little Rock>Milwaukee,499.25
+Little Rock>Mobile,340.3
+Little Rock>Montgomery,484.0
+Little Rock>Nashville,296.1
+Little Rock>New Orleans,161.1
+Little Rock>New York,1270.4
+Little Rock>Norfolk,1089.3
+Little Rock>Oklahoma City,488.85
+Little Rock>Philadelphia,1301.6999999999998
+Little Rock>Phoenix,1694.8
+Little Rock>Providence,1461.5
+Little Rock>Raleigh,970.35
+Little Rock>Reno,1747.55
+Little Rock>Richmond,1051.3
+Little Rock>Salt Lake City,1388.5
+Little Rock>San Antonio,593.5
+Little Rock>San Diego,1683.9
+Little Rock>San Francisco,1991.1
+Little Rock>Savannah,672.15
+Little Rock>Shreveport,166.8
+Little Rock>St. Louis,371.5
+Little Rock>Syracuse,1189.35
+Little Rock>Tampa,607.9
+Little Rock>Toledo,793.5
+Little Rock>Tucson,1466.3
+Little Rock>Tulsa,212.4
+Little Rock>Washington,1049.75
+Los Angeles>Albany,3153.55
+Los Angeles>Albuquerque,749.7
+Los Angeles>Allentown,2950.1
+Los Angeles>Amarillo,939.9000000000001
+Los Angeles>Atlanta,2143.5
+Los Angeles>Austin,1212.5
+Los Angeles>Bakersfield,394.9
+Los Angeles>Baltimore,3005.4
+Los Angeles>Baton Rouge,1696.1
+Los Angeles>Birmingham,2108.4
+Los Angeles>Boston,3208.75
+Los Angeles>Buffalo,2699.1
+Los Angeles>Charleston,2576.25
+Los Angeles>Charlotte,2451.0
+Los Angeles>Chattanooga,2083.55
+Los Angeles>Chicago,2199.7
+Los Angeles>Cincinnati,2131.0
+Los Angeles>Columbia,2333.2
+Los Angeles>Corpus Christi,1473.1
+Los Angeles>Dallas,1572.4
+Los Angeles>Dayton,2251.0
+Los Angeles>Detroit,2430.4
+Los Angeles>El Paso,592.2
+Los Angeles>Fort Wayne,2277.4
+Los Angeles>Fresno,434.7
+Los Angeles>Grand Rapids,2288.0
+Los Angeles>Green Bay,2243.6000000000004
+Los Angeles>Greensboro,2364.85
+Los Angeles>Harrisburg,2695.6
+Los Angeles>Hartford,3044.3
+Los Angeles>Houston,1549.85
+Los Angeles>Indianapolis,2025.0
+Los Angeles>Jackson,1830.05
+Los Angeles>Jacksonville,2254.65
+Los Angeles>Kansas City,1917.9
+Los Angeles>Knoxville,2117.2
+Los Angeles>Laredo,1442.95
+Los Angeles>Las Vegas,402.5
+Los Angeles>Lexington,2237.3
+Los Angeles>Little Rock,1751.35
+Los Angeles>Louisville,2072.6
+Los Angeles>Lubbock,1200.75
+Los Angeles>Madison,2062.5
+Los Angeles>Memphis,1937.5
+Los Angeles>Milwaukee,2069.0
+Los Angeles>Mobile,2005.4
+Los Angeles>Montgomery,2152.2
+Los Angeles>Nashville,2013.6
+Los Angeles>New Orleans,1722.2
+Los Angeles>New York,2981.4
+Los Angeles>Oklahoma City,1289.15
+Los Angeles>Philadelphia,3006.3
+Los Angeles>Phoenix,79.2
+Los Angeles>Providence,3211.1000000000004
+Los Angeles>Raleigh,2724.4
+Los Angeles>Reno,905.7
+Los Angeles>Richmond,2766.95
+Los Angeles>Salt Lake City,590.7
+Los Angeles>San Antonio,1301.65
+Los Angeles>San Francisco,642.7
+Los Angeles>Savannah,2394.0
+Los Angeles>Shreveport,1736.0500000000002
+Los Angeles>St. Louis,1965.85
+Los Angeles>Syracuse,2818.5
+Los Angeles>Tampa,2116.4
+Los Angeles>Toledo,2360.6
+Los Angeles>Tucson,322.5
+Los Angeles>Tulsa,1570.7
+Los Angeles>Washington,2743.6
+Louisville>Albany,1139.5
+Louisville>Albuquerque,1465.2
+Louisville>Amarillo,1176.3
+Louisville>Atlanta,237.0
+Louisville>Austin,1056.6
+Louisville>Bakersfield,1920.4
+Louisville>Baltimore,952.45
+Louisville>Baton Rouge,666.4
+Louisville>Birmingham,333.75
+Louisville>Boston,1155.1
+Louisville>Buffalo,666.0
+Louisville>Charleston,580.2
+Louisville>Chattanooga,185.2
+Louisville>Chicago,271.4
+Louisville>Cincinnati,71.05
+Louisville>Columbia,369.65
+Louisville>Corpus Christi,931.4
+Louisville>Dallas,666.5
+Louisville>Dayton,245.64999999999998
+Louisville>Detroit,549.6
+Louisville>El Paso,1535.7
+Louisville>Fort Wayne,365.65
+Louisville>Fresno,2128.5
+Louisville>Grand Rapids,515.2
+Louisville>Green Bay,562.3
+Louisville>Greensboro,334.8
+Louisville>Harrisburg,635.75
+Louisville>Hartford,994.9
+Louisville>Houston,742.3
+Louisville>Indianapolis,150.5
+Louisville>Jackson,487.2
+Louisville>Jacksonville,490.4
+Louisville>Kansas City,307.3
+Louisville>Knoxville,137.0
+Louisville>Las Vegas,1873.65
+Louisville>Lexington,178.4
+Louisville>Little Rock,404.2
+Louisville>Los Angeles,2099.25
+Louisville>Lubbock,1041.6
+Louisville>Madison,401.35
+Louisville>Memphis,207.1
+Louisville>Milwaukee,206.5
+Louisville>Mobile,466.4
+Louisville>Montgomery,510.65
+Louisville>Nashville,192.3
+Louisville>New Orleans,512.2
+Louisville>New York,898.2
+Louisville>Norfolk,739.7
+Louisville>Oklahoma City,861.7
+Louisville>Philadelphia,927.2
+Louisville>Phoenix,2027.8
+Louisville>Providence,1167.45
+Louisville>Raleigh,677.3
+Louisville>Reno,1989.9
+Louisville>Richmond,703.7
+Louisville>Salt Lake City,1666.45
+Louisville>San Antonio,973.4
+Louisville>San Francisco,2231.35
+Louisville>Savannah,464.6
+Louisville>Shreveport,517.05
+Louisville>St. Louis,199.95
+Louisville>Syracuse,795.95
+Louisville>Tampa,735.7
+Louisville>Toledo,430.5
+Louisville>Tucson,1787.6
+Louisville>Tulsa,585.2
+Louisville>Washington,680.45
+Lubbock>Albany,2166.1000000000004
+Lubbock>Albuquerque,813.7
+Lubbock>Allentown,1901.9
+Lubbock>Amarillo,420.8
+Lubbock>Atlanta,1020.3
+Lubbock>Austin,70.0
+Lubbock>Bakersfield,1193.9
+Lubbock>Baltimore,1905.7
+Lubbock>Baton Rouge,523.0
+Lubbock>Birmingham,951.2
+Lubbock>Boston,2125.1
+Lubbock>Buffalo,1681.2
+Lubbock>Charleston,1423.3
+Lubbock>Charlotte,1339.4
+Lubbock>Chattanooga,978.45
+Lubbock>Chicago,1217.1
+Lubbock>Cincinnati,1056.45
+Lubbock>Columbia,1206.0
+Lubbock>Corpus Christi,317.5
+Lubbock>Dallas,429.20000000000005
+Lubbock>Dayton,1242.6
+Lubbock>Detroit,1510.55
+Lubbock>El Paso,785.85
+Lubbock>Fort Wayne,1328.7
+Lubbock>Fresno,1405.6
+Lubbock>Grand Rapids,1402.55
+Lubbock>Green Bay,1415.6
+Lubbock>Greensboro,1249.6
+Lubbock>Harrisburg,1629.1
+Lubbock>Hartford,1979.0
+Lubbock>Houston,378.3
+Lubbock>Indianapolis,1012.5
+Lubbock>Jackson,675.7
+Lubbock>Jacksonville,1079.7
+Lubbock>Kansas City,969.3
+Lubbock>Knoxville,1065.6
+Lubbock>Las Vegas,1088.0
+Lubbock>Lexington,1153.3
+Lubbock>Little Rock,644.9
+Lubbock>Los Angeles,1193.45
+Lubbock>Louisville,1022.4
+Lubbock>Madison,1159.3
+Lubbock>Memphis,852.4
+Lubbock>Milwaukee,1101.65
+Lubbock>Mobile,826.7
+Lubbock>Montgomery,969.75
+Lubbock>Nashville,913.95
+Lubbock>New Orleans,578.7
+Lubbock>New York,1895.2
+Lubbock>Norfolk,1698.9
+Lubbock>Oklahoma City,203.6
+Lubbock>Philadelphia,1930.05
+Lubbock>Phoenix,1132.35
+Lubbock>Providence,2117.1
+Lubbock>Raleigh,1580.3
+Lubbock>Reno,1460.3
+Lubbock>Richmond,1690.5500000000002
+Lubbock>Salt Lake City,1008.4
+Lubbock>San Antonio,127.6
+Lubbock>San Diego,1195.25
+Lubbock>San Francisco,1539.4
+Lubbock>Savannah,1241.1
+Lubbock>Shreveport,580.35
+Lubbock>St. Louis,963.0
+Lubbock>Syracuse,1801.1
+Lubbock>Tampa,932.1
+Lubbock>Toledo,1389.35
+Lubbock>Tucson,946.4000000000001
+Lubbock>Tulsa,467.8
+Lubbock>Washington,1665.9499999999998
+Madison>Albany,1142.4
+Madison>Albuquerque,1351.5
+Madison>Amarillo,1178.3
+Madison>Atlanta,610.2
+Madison>Austin,1180.75
+Madison>Bakersfield,1835.4
+Madison>Baltimore,1104.1999999999998
+Madison>Baton Rouge,944.9
+Madison>Birmingham,709.75
+Madison>Boston,1257.6999999999998
+Madison>Buffalo,696.3
+Madison>Charleston,896.95
+Madison>Chattanooga,554.4
+Madison>Cincinnati,427.7
+Madison>Columbia,710.8
+Madison>Corpus Christi,1130.7
+Madison>Dallas,851.45
+Madison>Dayton,312.95
+Madison>Detroit,389.6
+Madison>El Paso,1476.4
+Madison>Fort Wayne,292.4
+Madison>Fresno,2021.75
+Madison>Grand Rapids,272.0
+Madison>Green Bay,274.9
+Madison>Greensboro,652.2
+Madison>Harrisburg,748.4
+Madison>Hartford,1095.3
+Madison>Houston,946.6
+Madison>Indianapolis,278.2
+Madison>Jackson,789.3
+Madison>Jacksonville,862.0999999999999
+Madison>Kansas City,218.2
+Madison>Laredo,1396.5500000000002
+Madison>Las Vegas,1766.3
+Madison>Lexington,500.5
+Madison>Little Rock,629.2
+Madison>Los Angeles,2047.8999999999999
+Madison>Louisville,392.6
+Madison>Lubbock,1167.7
+Madison>Memphis,514.0
+Madison>Milwaukee,210.7
+Madison>Mobile,811.3499999999999
+Madison>Montgomery,890.25
+Madison>Nashville,539.7
+Madison>New Orleans,769.1
+Madison>New York,990.6
+Madison>Norfolk,933.4
+Madison>Oklahoma City,979.5
+Madison>Philadelphia,1061.3
+Madison>Phoenix,2009.5
+Madison>Providence,1313.85
+Madison>Raleigh,940.05
+Madison>Reno,1766.6
+Madison>Richmond,865.75
+Madison>Salt Lake City,1529.1
+Madison>San Antonio,1136.5
+Madison>San Francisco,2091.2
+Madison>Savannah,827.4
+Madison>Shreveport,764.45
+Madison>St. Louis,285.4
+Madison>Syracuse,792.6
+Madison>Tampa,1092.8
+Madison>Toledo,337.4
+Madison>Tucson,1759.75
+Madison>Tulsa,748.55
+Madison>Washington,821.4
+Memphis>Albany,1332.0500000000002
+Memphis>Albuquerque,1314.1
+Memphis>Allentown,1092.2
+Memphis>Amarillo,1021.5
+Memphis>Atlanta,238.89999999999998
+Memphis>Austin,869.5999999999999
+Memphis>Bakersfield,1813.2
+Memphis>Baltimore,1111.5
+Memphis>Baton Rouge,476.0
+Memphis>Birmingham,270.1
+Memphis>Boston,1322.8
+Memphis>Buffalo,860.9
+Memphis>Charleston,673.55
+Memphis>Charlotte,550.0999999999999
+Memphis>Chattanooga,172.7
+Memphis>Chicago,452.4
+Memphis>Cincinnati,238.39999999999998
+Memphis>Columbia,427.95000000000005
+Memphis>Corpus Christi,721.1
+Memphis>Dallas,460.5
+Memphis>Dayton,440.65
+Memphis>Detroit,735.1
+Memphis>El Paso,1408.2
+Memphis>Fort Wayne,546.0
+Memphis>Fresno,2005.25
+Memphis>Grand Rapids,680.0
+Memphis>Green Bay,729.95
+Memphis>Greensboro,453.45000000000005
+Memphis>Harrisburg,807.5
+Memphis>Hartford,1166.0
+Memphis>Houston,545.1
+Memphis>Indianapolis,255.5
+Memphis>Jackson,310.1
+Memphis>Jacksonville,455.6
+Memphis>Kansas City,339.8
+Memphis>Laredo,1000.1
+Memphis>Las Vegas,1716.4
+Memphis>Lexington,334.7
+Memphis>Little Rock,215.65
+Memphis>Los Angeles,1905.1
+Memphis>Louisville,216.5
+Memphis>Lubbock,848.95
+Memphis>Madison,508.9
+Memphis>Milwaukee,349.8
+Memphis>Mobile,333.8
+Memphis>Montgomery,432.2
+Memphis>Nashville,120.05
+Memphis>New Orleans,322.15
+Memphis>New York,1064.45
+Memphis>Norfolk,906.7
+Memphis>Oklahoma City,692.2
+Memphis>Philadelphia,1108.6
+Memphis>Phoenix,1881.0
+Memphis>Providence,1309.0
+Memphis>Raleigh,805.7
+Memphis>Reno,1897.1
+Memphis>Richmond,862.1
+Memphis>Salt Lake City,1580.5
+Memphis>San Antonio,783.2
+Memphis>San Diego,1870.35
+Memphis>San Francisco,2127.8
+Memphis>Savannah,521.7
+Memphis>Shreveport,324.4
+Memphis>St. Louis,243.9
+Memphis>Syracuse,992.4
+Memphis>Tampa,626.1
+Memphis>Toledo,616.95
+Memphis>Tucson,1644.6
+Memphis>Tulsa,402.2
+Memphis>Washington,857.4
+Milwaukee>Albany,1106.15
+Milwaukee>Albuquerque,1387.45
+Milwaukee>Allentown,934.8
+Milwaukee>Amarillo,1157.0500000000002
+Milwaukee>Atlanta,421.1
+Milwaukee>Austin,1115.9
+Milwaukee>Bakersfield,1886.95
+Milwaukee>Baltimore,997.0
+Milwaukee>Baton Rouge,798.95
+Milwaukee>Birmingham,527.3
+Milwaukee>Boston,1206.8
+Milwaukee>Buffalo,641.75
+Milwaukee>Charleston,726.0999999999999
+Milwaukee>Charlotte,613.5
+Milwaukee>Chattanooga,377.54999999999995
+Milwaukee>Chicago,140.85
+Milwaukee>Cincinnati,239.7
+Milwaukee>Columbia,538.8499999999999
+Milwaukee>Corpus Christi,1020.9000000000001
+Milwaukee>Dallas,757.0
+Milwaukee>Dayton,199.3
+Milwaukee>Detroit,431.0
+Milwaukee>El Paso,1514.4
+Milwaukee>Fort Wayne,251.95
+Milwaukee>Fresno,2076.3999999999996
+Milwaukee>Grand Rapids,350.25
+Milwaukee>Green Bay,398.8
+Milwaukee>Greensboro,473.7
+Milwaukee>Harrisburg,648.0
+Milwaukee>Hartford,1026.8000000000002
+Milwaukee>Houston,837.5
+Milwaukee>Indianapolis,114.9
+Milwaukee>Jackson,649.2
+Milwaukee>Jacksonville,681.2
+Milwaukee>Kansas City,183.2
+Milwaukee>Laredo,1293.6
+Milwaukee>Las Vegas,1807.35
+Milwaukee>Lexington,324.15
+Milwaukee>Little Rock,505.5
+Milwaukee>Los Angeles,2075.3
+Milwaukee>Louisville,208.1
+Milwaukee>Lubbock,1102.7
+Milwaukee>Madison,209.8
+Milwaukee>Memphis,349.45
+Milwaukee>Mobile,640.1
+Milwaukee>Montgomery,698.7
+Milwaukee>Nashville,368.1
+Milwaukee>New Orleans,631.9000000000001
+Milwaukee>New York,922.15
+Milwaukee>Norfolk,828.5
+Milwaukee>Oklahoma City,911.55
+Milwaukee>Philadelphia,967.75
+Milwaukee>Phoenix,2002.1
+Milwaukee>Providence,1218.75
+Milwaukee>Raleigh,795.0
+Milwaukee>Reno,1869.8
+Milwaukee>Richmond,751.9
+Milwaukee>Salt Lake City,1629.4
+Milwaukee>San Antonio,1058.5
+Milwaukee>San Diego,1973.9
+Milwaukee>San Francisco,2145.8
+Milwaukee>Savannah,643.8
+Milwaukee>Shreveport,634.3
+Milwaukee>St. Louis,153.25
+Milwaukee>Syracuse,759.3
+Milwaukee>Tampa,921.75
+Milwaukee>Toledo,326.9
+Milwaukee>Tucson,1771.4
+Milwaukee>Tulsa,657.5
+Milwaukee>Washington,722.2
+Mobile>Albany,1464.65
+Mobile>Albuquerque,1468.1
+Mobile>Allentown,1157.75
+Mobile>Amarillo,1107.6
+Mobile>Atlanta,297.5
+Mobile>Austin,831.6
+Mobile>Bakersfield,1930.7
+Mobile>Baltimore,1142.5500000000002
+Mobile>Baton Rouge,338.55
+Mobile>Birmingham,188.25
+Mobile>Boston,1380.2
+Mobile>Buffalo,1029.75
+Mobile>Charleston,618.3
+Mobile>Charlotte,519.9000000000001
+Mobile>Chattanooga,310.6
+Mobile>Cincinnati,460.2
+Mobile>Columbia,421.2
+Mobile>Corpus Christi,603.3
+Mobile>Dallas,433.65
+Mobile>Dayton,686.8
+Mobile>Detroit,997.0
+Mobile>El Paso,1509.3
+Mobile>Fort Wayne,804.6
+Mobile>Fresno,2161.6
+Mobile>Grand Rapids,964.0
+Mobile>Green Bay,1013.9
+Mobile>Greensboro,510.85
+Mobile>Harrisburg,927.5
+Mobile>Hartford,1229.8
+Mobile>Houston,473.0
+Mobile>Indianapolis,558.35
+Mobile>Jackson,199.3
+Mobile>Jacksonville,278.4
+Mobile>Kansas City,656.05
+Mobile>Knoxville,397.7
+Mobile>Laredo,824.2
+Mobile>Las Vegas,1857.5
+Mobile>Lexington,488.8
+Mobile>Little Rock,344.4
+Mobile>Los Angeles,2009.7
+Mobile>Louisville,466.9
+Mobile>Lubbock,833.25
+Mobile>Madison,817.9
+Mobile>Memphis,332.1
+Mobile>Milwaukee,644.65
+Mobile>Montgomery,172.4
+Mobile>Nashville,295.65
+Mobile>New Orleans,293.35
+Mobile>New York,1162.0
+Mobile>Norfolk,943.0
+Mobile>Oklahoma City,721.3
+Mobile>Philadelphia,1178.3
+Mobile>Phoenix,1930.9
+Mobile>Providence,1333.15
+Mobile>Raleigh,786.3
+Mobile>Reno,2076.55
+Mobile>Richmond,926.8
+Mobile>Salt Lake City,1690.25
+Mobile>San Antonio,741.0
+Mobile>San Francisco,2249.9
+Mobile>Savannah,442.9
+Mobile>Shreveport,301.5
+Mobile>St. Louis,555.9
+Mobile>Syracuse,1151.25
+Mobile>Tampa,312.5
+Mobile>Toledo,867.5999999999999
+Mobile>Tucson,1741.7
+Mobile>Tulsa,472.95
+Mobile>Washington,947.5999999999999
+Montgomery>Albany,1397.7
+Montgomery>Albuquerque,1613.0
+Montgomery>Allentown,1071.6
+Montgomery>Amarillo,1254.9
+Montgomery>Atlanta,298.75
+Montgomery>Austin,967.4
+Montgomery>Bakersfield,2087.6
+Montgomery>Baltimore,1046.9
+Montgomery>Baton Rouge,470.6
+Montgomery>Birmingham,196.7
+Montgomery>Boston,1257.3
+Montgomery>Buffalo,969.6
+Montgomery>Charleston,499.8
+Montgomery>Charlotte,422.9
+Montgomery>Chattanooga,343.6
+Montgomery>Chicago,748.9
+Montgomery>Cincinnati,478.6
+Montgomery>Columbia,340.0
+Montgomery>Corpus Christi,726.1
+Montgomery>Dallas,574.5
+Montgomery>Dayton,708.45
+Montgomery>Detroit,993.7
+Montgomery>El Paso,1649.9
+Montgomery>Fort Wayne,815.35
+Montgomery>Fresno,2322.5
+Montgomery>Grand Rapids,980.8
+Montgomery>Green Bay,1051.8
+Montgomery>Greensboro,449.25
+Montgomery>Harrisburg,867.4
+Montgomery>Hartford,1134.9
+Montgomery>Houston,613.5
+Montgomery>Indianapolis,620.0999999999999
+Montgomery>Jackson,353.9
+Montgomery>Jacksonville,143.7
+Montgomery>Kansas City,737.8499999999999
+Montgomery>Knoxville,407.3
+Montgomery>Laredo,927.0
+Montgomery>Las Vegas,1978.3
+Montgomery>Lexington,475.1
+Montgomery>Little Rock,488.79999999999995
+Montgomery>Los Angeles,2124.4
+Montgomery>Louisville,506.1
+Montgomery>Lubbock,972.3
+Montgomery>Madison,888.2
+Montgomery>Memphis,424.5
+Montgomery>Milwaukee,696.6
+Montgomery>Mobile,177.35
+Montgomery>Nashville,364.35
+Montgomery>New Orleans,446.6
+Montgomery>New York,1072.3000000000002
+Montgomery>Norfolk,833.4000000000001
+Montgomery>Oklahoma City,863.7
+Montgomery>Philadelphia,1077.5
+Montgomery>Phoenix,2071.45
+Montgomery>Providence,1216.3
+Montgomery>Raleigh,680.1
+Montgomery>Reno,2202.8
+Montgomery>Richmond,832.0999999999999
+Montgomery>Salt Lake City,1857.0
+Montgomery>San Antonio,875.25
+Montgomery>San Diego,2047.8
+Montgomery>San Francisco,2392.25
+Montgomery>Savannah,332.04999999999995
+Montgomery>Shreveport,451.0
+Montgomery>St. Louis,635.85
+Montgomery>Syracuse,1106.4
+Montgomery>Tampa,268.3
+Montgomery>Toledo,865.2
+Montgomery>Tucson,1872.8
+Montgomery>Tulsa,628.8
+Montgomery>Washington,854.6
+Nashville>Albany,1268.0
+Nashville>Albuquerque,1417.9
+Nashville>Allentown,1008.3499999999999
+Nashville>Amarillo,1110.35
+Nashville>Atlanta,140.95
+Nashville>Austin,931.2
+Nashville>Bakersfield,1903.9
+Nashville>Baltimore,1022.5
+Nashville>Baton Rouge,511.65
+Nashville>Birmingham,196.7
+Nashville>Boston,1238.9
+Nashville>Buffalo,798.7
+Nashville>Charleston,569.9
+Nashville>Chattanooga,80.9
+Nashville>Chicago,433.6
+Nashville>Cincinnati,189.1
+Nashville>Columbia,340.55
+Nashville>Corpus Christi,768.55
+Nashville>Dallas,521.7
+Nashville>Dayton,422.6
+Nashville>Detroit,729.5
+Nashville>El Paso,1492.8
+Nashville>Fort Wayne,532.6
+Nashville>Fresno,2097.8999999999996
+Nashville>Grand Rapids,676.6
+Nashville>Green Bay,741.1
+Nashville>Greensboro,369.65
+Nashville>Harrisburg,740.7
+Nashville>Hartford,1079.65
+Nashville>Houston,596.0
+Nashville>Indianapolis,277.1
+Nashville>Jackson,337.65
+Nashville>Jacksonville,376.0
+Nashville>Kansas City,403.1
+Nashville>Laredo,1028.4
+Nashville>Las Vegas,1809.05
+Nashville>Lexington,257.4
+Nashville>Little Rock,291.5
+Nashville>Los Angeles,2025.1
+Nashville>Louisville,185.6
+Nashville>Lubbock,922.8
+Nashville>Madison,548.8
+Nashville>Memphis,114.8
+Nashville>Milwaukee,369.85
+Nashville>Mobile,299.4
+Nashville>Montgomery,359.6
+Nashville>New Orleans,368.75
+Nashville>New York,999.4000000000001
+Nashville>Oklahoma City,765.6
+Nashville>Philadelphia,1024.05
+Nashville>Phoenix,1966.35
+Nashville>Providence,1237.6
+Nashville>Raleigh,715.3
+Nashville>Reno,1973.9499999999998
+Nashville>Richmond,776.3
+Nashville>Salt Lake City,1638.3
+Nashville>San Antonio,849.8
+Nashville>San Diego,1907.05
+Nashville>San Francisco,2188.0
+Nashville>Savannah,423.15
+Nashville>Shreveport,375.1
+Nashville>St. Louis,291.45000000000005
+Nashville>Syracuse,936.3
+Nashville>Tampa,575.3
+Nashville>Toledo,589.3
+Nashville>Tucson,1736.15
+Nashville>Tulsa,484.0
+Nashville>Washington,775.9
+New Orleans>Albany,1628.7
+New Orleans>Albuquerque,1199.7
+New Orleans>Allentown,1328.2
+New Orleans>Amarillo,831.55
+New Orleans>Atlanta,456.70000000000005
+New Orleans>Austin,583.2
+New Orleans>Bakersfield,1667.45
+New Orleans>Baltimore,1382.8
+New Orleans>Baton Rouge,184.5
+New Orleans>Birmingham,402.4
+New Orleans>Boston,1586.8
+New Orleans>Buffalo,1154.5
+New Orleans>Charleston,851.5999999999999
+New Orleans>Charlotte,765.1
+New Orleans>Chattanooga,416.85
+New Orleans>Chicago,742.3
+New Orleans>Cincinnati,532.2
+New Orleans>Columbia,640.1
+New Orleans>Corpus Christi,419.6
+New Orleans>Dallas,184.4
+New Orleans>Dayton,742.5
+New Orleans>Detroit,1033.8
+New Orleans>El Paso,1233.8
+New Orleans>Fort Wayne,839.4
+New Orleans>Fresno,1873.5
+New Orleans>Grand Rapids,953.85
+New Orleans>Green Bay,1002.85
+New Orleans>Greensboro,701.6
+New Orleans>Harrisburg,1086.9
+New Orleans>Hartford,1429.4
+New Orleans>Houston,245.8
+New Orleans>Indianapolis,532.2
+New Orleans>Jacksonville,538.9
+New Orleans>Kansas City,557.2
+New Orleans>Laredo,692.2
+New Orleans>Las Vegas,1563.3
+New Orleans>Lexington,607.7
+New Orleans>Little Rock,169.14999999999998
+New Orleans>Los Angeles,1731.4
+New Orleans>Louisville,522.7
+New Orleans>Lubbock,576.8
+New Orleans>Madison,760.6
+New Orleans>Memphis,323.9
+New Orleans>Milwaukee,638.7
+New Orleans>Mobile,294.75
+New Orleans>Montgomery,441.15
+New Orleans>Nashville,371.85
+New Orleans>New York,1336.0
+New Orleans>Oklahoma City,448.95
+New Orleans>Philadelphia,1377.0
+New Orleans>Phoenix,1651.5
+New Orleans>Providence,1552.3
+New Orleans>Raleigh,1032.45
+New Orleans>Reno,1813.5500000000002
+New Orleans>Richmond,1118.1
+New Orleans>Salt Lake City,1396.6
+New Orleans>San Antonio,508.4
+New Orleans>San Diego,1682.9
+New Orleans>San Francisco,2008.85
+New Orleans>Savannah,687.3
+New Orleans>Shreveport,70.0
+New Orleans>St. Louis,503.95000000000005
+New Orleans>Syracuse,1281.3
+New Orleans>Tampa,508.0
+New Orleans>Toledo,910.0
+New Orleans>Tucson,1437.9
+New Orleans>Tulsa,207.0
+New Orleans>Washington,1128.8
+New York>Albany,378.95000000000005
+New York>Albuquerque,2277.0
+New York>Allentown,70.0
+New York>Amarillo,2032.65
+New York>Atlanta,910.5
+New York>Austin,1905.1
+New York>Bakersfield,2781.5
+New York>Baltimore,185.6
+New York>Baton Rouge,1461.4
+New York>Birmingham,993.45
+New York>Boston,288.65
+New York>Buffalo,335.2
+New York>Charleston,622.45
+New York>Charlotte,662.5
+New York>Chattanooga,942.25
+New York>Chicago,825.7
+New York>Cincinnati,855.6
+New York>Columbia,757.1
+New York>Corpus Christi,1735.2
+New York>Dallas,1483.4499999999998
+New York>Dayton,746.1
+New York>Detroit,691.55
+New York>El Paso,2416.4
+New York>Fort Wayne,725.45
+New York>Fresno,2981.75
+New York>Grand Rapids,803.75
+New York>Green Bay,897.5
+New York>Greensboro,663.1
+New York>Harrisburg,292.4
+New York>Hartford,120.65
+New York>Houston,1552.55
+New York>Indianapolis,961.6
+New York>Jackson,1306.7
+New York>Jacksonville,959.5999999999999
+New York>Kansas City,1082.2
+New York>Knoxville,853.95
+New York>Laredo,1871.1
+New York>Las Vegas,2690.8
+New York>Lexington,760.0
+New York>Little Rock,1269.0
+New York>Los Angeles,2945.7
+New York>Louisville,894.7
+New York>Lubbock,1905.65
+New York>Madison,988.8
+New York>Memphis,1073.3
+New York>Milwaukee,914.75
+New York>Mobile,1163.6
+New York>Montgomery,1065.75
+New York>Nashville,996.8
+New York>New Orleans,1340.85
+New York>Norfolk,289.2
+New York>Oklahoma City,1737.5
+New York>Philadelphia,100.25
+New York>Phoenix,2896.95
+New York>Providence,357.6
+New York>Raleigh,461.2
+New York>Reno,2746.2
+New York>Richmond,261.7
+New York>Salt Lake City,2532.6
+New York>San Antonio,1834.15
+New York>San Diego,2851.3
+New York>San Francisco,3076.8
+New York>Savannah,772.5
+New York>Shreveport,1346.0500000000002
+New York>St. Louis,1027.0
+New York>Syracuse,312.2
+New York>Tampa,1278.1
+New York>Toledo,679.0999999999999
+New York>Tucson,2654.9
+New York>Tulsa,1462.9
+New York>Washington,244.1
+Norfolk>Albany,644.05
+Norfolk>Amarillo,1906.65
+Norfolk>Atlanta,718.0
+Norfolk>Austin,1704.65
+Norfolk>Bakersfield,2657.4
+Norfolk>Birmingham,751.0
+Norfolk>Buffalo,437.4
+Norfolk>Cincinnati,720.55
+Norfolk>Columbia,532.15
+Norfolk>Corpus Christi,1536.35
+Norfolk>Detroit,743.05
+Norfolk>El Paso,2227.0
+Norfolk>Fort Wayne,711.25
+Norfolk>Grand Rapids,829.3
+Norfolk>Green Bay,908.6
+Norfolk>Harrisburg,279.3
+Norfolk>Jacksonville,713.1
+Norfolk>Las Vegas,2510.8
+Norfolk>Lexington,604.2
+Norfolk>Los Angeles,2844.6
+Norfolk>Lubbock,1676.9
+Norfolk>Madison,957.7
+Norfolk>Memphis,905.7
+Norfolk>Milwaukee,834.6
+Norfolk>Mobile,938.5
+Norfolk>Montgomery,816.7
+Norfolk>Nashville,814.9
+Norfolk>New York,277.4
+Norfolk>Oklahoma City,1550.25
+Norfolk>Philadelphia,261.5
+Norfolk>Phoenix,2808.6
+Norfolk>Providence,436.6
+Norfolk>Raleigh,172.0
+Norfolk>Reno,2674.4
+Norfolk>Richmond,125.9
+Norfolk>San Antonio,1642.8
+Norfolk>San Francisco,2964.45
+Norfolk>Syracuse,468.9
+Norfolk>Tampa,1057.15
+Norfolk>Toledo,676.5
+Norfolk>Tulsa,1272.8
+Norfolk>Washington,177.8
+Oklahoma City>Albany,1999.95
+Oklahoma City>Albuquerque,808.8499999999999
+Oklahoma City>Allentown,1730.6
+Oklahoma City>Amarillo,423.7
+Oklahoma City>Atlanta,870.9
+Oklahoma City>Austin,239.0
+Oklahoma City>Bakersfield,1240.1
+Oklahoma City>Baltimore,1773.9499999999998
+Oklahoma City>Baton Rouge,435.5
+Oklahoma City>Birmingham,818.95
+Oklahoma City>Boston,1999.6999999999998
+Oklahoma City>Buffalo,1516.3
+Oklahoma City>Charleston,1299.9
+Oklahoma City>Charlotte,1201.1
+Oklahoma City>Chattanooga,823.0
+Oklahoma City>Chicago,1038.5
+Oklahoma City>Cincinnati,906.85
+Oklahoma City>Columbia,1068.4
+Oklahoma City>Corpus Christi,339.8
+Oklahoma City>Dallas,304.7
+Oklahoma City>Dayton,1063.3000000000002
+Oklahoma City>Detroit,1317.35
+Oklahoma City>El Paso,816.2
+Oklahoma City>Fort Wayne,1145.95
+Oklahoma City>Fresno,1453.7
+Oklahoma City>Grand Rapids,1222.0500000000002
+Oklahoma City>Green Bay,1221.55
+Oklahoma City>Greensboro,1121.9
+Oklahoma City>Harrisburg,1471.3000000000002
+Oklahoma City>Hartford,1844.6
+Oklahoma City>Houston,295.6
+Oklahoma City>Indianapolis,846.8499999999999
+Oklahoma City>Jackson,527.9
+Oklahoma City>Jacksonville,975.95
+Oklahoma City>Kansas City,796.5
+Oklahoma City>Laredo,545.1
+Oklahoma City>Las Vegas,1161.25
+Oklahoma City>Lexington,1003.95
+Oklahoma City>Little Rock,496.4
+Oklahoma City>Los Angeles,1302.1
+Oklahoma City>Louisville,872.3
+Oklahoma City>Lubbock,202.0
+Oklahoma City>Madison,985.7
+Oklahoma City>Memphis,687.65
+Oklahoma City>Milwaukee,913.4
+Oklahoma City>Mobile,717.5
+Oklahoma City>Montgomery,869.8
+Oklahoma City>Nashville,768.0
+Oklahoma City>New Orleans,452.4
+Oklahoma City>New York,1743.25
+Oklahoma City>Norfolk,1528.6
+Oklahoma City>Philadelphia,1783.9
+Oklahoma City>Phoenix,1228.8
+Oklahoma City>Providence,1959.4
+Oklahoma City>Raleigh,1448.8
+Oklahoma City>Reno,1439.6
+Oklahoma City>Richmond,1526.35
+Oklahoma City>Salt Lake City,1019.95
+Oklahoma City>San Antonio,210.3
+Oklahoma City>San Diego,1279.55
+Oklahoma City>San Francisco,1566.2
+Oklahoma City>Savannah,1129.1
+Oklahoma City>Shreveport,442.4
+Oklahoma City>St. Louis,786.9
+Oklahoma City>Syracuse,1639.7
+Oklahoma City>Tampa,871.1
+Oklahoma City>Toledo,1234.2
+Oklahoma City>Tucson,1019.1
+Oklahoma City>Tulsa,308.15
+Oklahoma City>Washington,1507.6
+Philadelphia>Albany,417.0
+Philadelphia>Albuquerque,2355.4
+Philadelphia>Allentown,105.8
+Philadelphia>Amarillo,2098.45
+Philadelphia>Atlanta,938.1500000000001
+Philadelphia>Austin,1943.6
+Philadelphia>Bakersfield,2841.5
+Philadelphia>Baltimore,107.2
+Philadelphia>Baton Rouge,1479.6
+Philadelphia>Birmingham,1009.45
+Philadelphia>Boston,232.15
+Philadelphia>Buffalo,408.3
+Philadelphia>Charleston,619.5
+Philadelphia>Chattanooga,975.0
+Philadelphia>Cincinnati,899.25
+Philadelphia>Columbia,774.15
+Philadelphia>Corpus Christi,1746.1
+Philadelphia>Dallas,1502.6
+Philadelphia>Dayton,796.9
+Philadelphia>Detroit,772.25
+Philadelphia>El Paso,2464.9
+Philadelphia>Fort Wayne,790.5
+Philadelphia>Fresno,3054.9
+Philadelphia>Grand Rapids,885.7
+Philadelphia>Green Bay,971.35
+Philadelphia>Greensboro,695.95
+Philadelphia>Harrisburg,336.9
+Philadelphia>Hartford,73.25
+Philadelphia>Houston,1599.4
+Philadelphia>Indianapolis,1010.2
+Philadelphia>Jackson,1307.8
+Philadelphia>Jacksonville,958.2
+Philadelphia>Kansas City,1144.0
+Philadelphia>Knoxville,878.5
+Philadelphia>Laredo,1971.6
+Philadelphia>Las Vegas,2769.2
+Philadelphia>Lexington,797.3
+Philadelphia>Little Rock,1310.55
+Philadelphia>Los Angeles,3008.7
+Philadelphia>Louisville,930.4
+Philadelphia>Lubbock,1908.7
+Philadelphia>Madison,1060.6
+Philadelphia>Memphis,1114.2
+Philadelphia>Milwaukee,980.35
+Philadelphia>Mobile,1174.7
+Philadelphia>Montgomery,1074.4
+Philadelphia>Nashville,1030.4
+Philadelphia>New Orleans,1374.0
+Philadelphia>New York,101.30000000000001
+Philadelphia>Norfolk,263.55
+Philadelphia>Oklahoma City,1774.1
+Philadelphia>Phoenix,2926.7
+Philadelphia>Providence,284.4
+Philadelphia>Raleigh,439.5
+Philadelphia>Reno,2794.65
+Philadelphia>Richmond,275.5
+Philadelphia>Salt Lake City,2562.5
+Philadelphia>San Antonio,1857.0
+Philadelphia>San Diego,2841.1
+Philadelphia>San Francisco,3071.2
+Philadelphia>Savannah,769.55
+Philadelphia>Shreveport,1373.1
+Philadelphia>St. Louis,1078.8
+Philadelphia>Syracuse,392.0
+Philadelphia>Tampa,1286.9
+Philadelphia>Toledo,751.45
+Philadelphia>Tucson,2690.8
+Philadelphia>Tulsa,1483.5
+Philadelphia>Washington,273.04999999999995
+Phoenix>Albany,3102.5
+Phoenix>Albuquerque,695.55
+Phoenix>Amarillo,880.9
+Phoenix>Atlanta,2081.8
+Phoenix>Austin,1157.6
+Phoenix>Bakersfield,381.6
+Phoenix>Baltimore,2992.0
+Phoenix>Baton Rouge,1628.8
+Phoenix>Birmingham,2046.1
+Phoenix>Boston,3147.1
+Phoenix>Buffalo,2630.3
+Phoenix>Charleston,2504.8
+Phoenix>Charlotte,2376.3
+Phoenix>Chattanooga,2008.0
+Phoenix>Chicago,2152.8
+Phoenix>Cincinnati,2075.0
+Phoenix>Columbia,2280.6
+Phoenix>Corpus Christi,1418.3
+Phoenix>Dallas,1519.7
+Phoenix>Dayton,2176.1
+Phoenix>Detroit,2375.95
+Phoenix>El Paso,547.9000000000001
+Phoenix>Fort Wayne,2223.3999999999996
+Phoenix>Fresno,457.9
+Phoenix>Grand Rapids,2236.45
+Phoenix>Green Bay,2207.75
+Phoenix>Greensboro,2317.3
+Phoenix>Harrisburg,2618.7
+Phoenix>Hartford,3002.7
+Phoenix>Houston,1498.3
+Phoenix>Indianapolis,1972.9
+Phoenix>Jackson,1745.0
+Phoenix>Jacksonville,2185.6
+Phoenix>Kansas City,1858.6
+Phoenix>Knoxville,2107.75
+Phoenix>Laredo,1365.15
+Phoenix>Las Vegas,383.75
+Phoenix>Lexington,2172.3999999999996
+Phoenix>Little Rock,1691.5
+Phoenix>Los Angeles,79.25
+Phoenix>Louisville,2036.5
+Phoenix>Lubbock,1141.75
+Phoenix>Madison,1998.15
+Phoenix>Memphis,1879.05
+Phoenix>Milwaukee,2014.1
+Phoenix>Mobile,1933.95
+Phoenix>Montgomery,2072.3
+Phoenix>Nashville,1954.9
+Phoenix>New Orleans,1670.4499999999998
+Phoenix>New York,2913.35
+Phoenix>Oklahoma City,1237.35
+Phoenix>Philadelphia,2941.7
+Phoenix>Providence,3169.5
+Phoenix>Raleigh,2651.1000000000004
+Phoenix>Reno,907.4
+Phoenix>Richmond,2708.4
+Phoenix>Salt Lake City,558.8499999999999
+Phoenix>San Antonio,1235.6
+Phoenix>San Diego,290.4
+Phoenix>San Francisco,668.25
+Phoenix>Savannah,2348.8
+Phoenix>Shreveport,1668.1
+Phoenix>St. Louis,1910.15
+Phoenix>Syracuse,2764.3
+Phoenix>Tampa,2062.25
+Phoenix>Toledo,2303.5
+Phoenix>Tucson,276.15
+Phoenix>Tulsa,1511.3000000000002
+Phoenix>Washington,2682.15
+Providence>Albany,550.55
+Providence>Albuquerque,2595.8
+Providence>Allentown,347.8
+Providence>Amarillo,2298.45
+Providence>Atlanta,1120.4
+Providence>Austin,2117.4
+Providence>Bakersfield,3062.55
+Providence>Baltimore,236.5
+Providence>Baton Rouge,1626.55
+Providence>Birmingham,1173.9
+Providence>Boston,168.85
+Providence>Buffalo,667.65
+Providence>Charleston,722.8
+Providence>Chattanooga,1159.1
+Providence>Chicago,1103.8
+Providence>Cincinnati,1105.95
+Providence>Columbia,931.6
+Providence>Corpus Christi,1924.8
+Providence>Dallas,1695.0
+Providence>Dayton,1052.6
+Providence>Detroit,1033.7
+Providence>El Paso,2664.1499999999996
+Providence>Fort Wayne,1043.7
+Providence>Fresno,3277.5
+Providence>Grand Rapids,1151.8000000000002
+Providence>Green Bay,1232.2
+Providence>Greensboro,874.9
+Providence>Harrisburg,589.7
+Providence>Hartford,265.15
+Providence>Houston,1766.8
+Providence>Indianapolis,1222.9
+Providence>Jackson,1507.9
+Providence>Jacksonville,1098.15
+Providence>Kansas City,1372.5
+Providence>Las Vegas,3007.8
+Providence>Lexington,1010.6500000000001
+Providence>Little Rock,1489.3
+Providence>Los Angeles,3207.5
+Providence>Louisville,1139.55
+Providence>Lubbock,2081.5
+Providence>Madison,1313.7
+Providence>Memphis,1308.7
+Providence>Milwaukee,1223.35
+Providence>Mobile,1331.15
+Providence>Montgomery,1223.95
+Providence>Nashville,1211.0500000000002
+Providence>New Orleans,1522.1
+Providence>New York,362.1
+Providence>Norfolk,417.9
+Providence>Oklahoma City,1977.1
+Providence>Philadelphia,283.5
+Providence>Phoenix,3157.8
+Providence>Raleigh,560.5
+Providence>Reno,3015.6
+Providence>Richmond,484.9
+Providence>Salt Lake City,2814.85
+Providence>San Antonio,2024.8
+Providence>San Diego,3130.0
+Providence>San Francisco,3315.5
+Providence>Savannah,917.6
+Providence>Shreveport,1566.7
+Providence>St. Louis,1308.5
+Providence>Syracuse,644.2
+Providence>Tampa,1397.3
+Providence>Toledo,1006.25
+Providence>Tucson,2926.05
+Providence>Tulsa,1684.15
+Providence>Washington,504.3
+Raleigh>Albany,812.9
+Raleigh>Albuquerque,2091.65
+Raleigh>Allentown,461.8
+Raleigh>Amarillo,1813.35
+Raleigh>Atlanta,594.4
+Raleigh>Austin,1584.6
+Raleigh>Bakersfield,2602.9
+Raleigh>Baltimore,393.05
+Raleigh>Baton Rouge,1105.5
+Raleigh>Birmingham,651.8
+Raleigh>Boston,614.15
+Raleigh>Buffalo,528.9
+Raleigh>Charleston,197.5
+Raleigh>Charlotte,279.6
+Raleigh>Chattanooga,653.15
+Raleigh>Chicago,732.1
+Raleigh>Cincinnati,634.65
+Raleigh>Columbia,404.8
+Raleigh>Corpus Christi,1372.25
+Raleigh>Dallas,1163.9
+Raleigh>Dayton,656.6
+Raleigh>Detroit,810.6
+Raleigh>El Paso,2167.3500000000004
+Raleigh>Fort Wayne,703.95
+Raleigh>Fresno,2808.4
+Raleigh>Grand Rapids,848.6
+Raleigh>Green Bay,960.3
+Raleigh>Greensboro,365.9
+Raleigh>Harrisburg,372.9
+Raleigh>Hartford,490.7
+Raleigh>Houston,1230.95
+Raleigh>Indianapolis,783.2
+Raleigh>Jacksonville,554.05
+Raleigh>Kansas City,939.8
+Raleigh>Knoxville,570.9
+Raleigh>Laredo,1591.15
+Raleigh>Las Vegas,2505.0
+Raleigh>Lexington,517.9
+Raleigh>Little Rock,979.3499999999999
+Raleigh>Los Angeles,2700.0
+Raleigh>Louisville,683.7
+Raleigh>Lubbock,1592.85
+Raleigh>Madison,946.3
+Raleigh>Memphis,801.6
+Raleigh>Milwaukee,802.0
+Raleigh>Mobile,793.95
+Raleigh>Montgomery,675.45
+Raleigh>Nashville,718.85
+Raleigh>New Orleans,1019.6
+Raleigh>New York,460.0
+Raleigh>Norfolk,195.0
+Raleigh>Oklahoma City,1439.85
+Raleigh>Philadelphia,443.1
+Raleigh>Phoenix,2624.2
+Raleigh>Providence,557.0
+Raleigh>Reno,2616.3
+Raleigh>Richmond,242.4
+Raleigh>Salt Lake City,2329.6
+Raleigh>San Antonio,1502.5
+Raleigh>San Diego,2621.6
+Raleigh>San Francisco,2891.2
+Raleigh>Savannah,366.3
+Raleigh>Shreveport,1027.3
+Raleigh>St. Louis,860.3
+Raleigh>Syracuse,614.4
+Raleigh>Tampa,864.1500000000001
+Raleigh>Toledo,704.75
+Raleigh>Tucson,2413.7
+Raleigh>Tulsa,1161.5
+Raleigh>Washington,300.5
+Reno>Albany,2847.1
+Reno>Albuquerque,685.2
+Reno>Amarillo,1057.85
+Reno>Atlanta,2098.1
+Reno>Austin,1491.6
+Reno>Bakersfield,532.75
+Reno>Baltimore,2850.2
+Reno>Baton Rouge,1840.2
+Reno>Birmingham,2130.9
+Reno>Boston,3015.8999999999996
+Reno>Buffalo,2431.3999999999996
+Reno>Charleston,2531.9
+Reno>Charlotte,2424.5
+Reno>Chattanooga,2013.9
+Reno>Chicago,1927.1
+Reno>Cincinnati,2016.6
+Reno>Columbia,2291.65
+Reno>Corpus Christi,1747.9
+Reno>Dallas,1689.9
+Reno>Dayton,2020.7
+Reno>Detroit,2090.6
+Reno>El Paso,740.85
+Reno>Fort Wayne,2047.0500000000002
+Reno>Fresno,543.5
+Reno>Grand Rapids,1974.15
+Reno>Green Bay,1914.15
+Reno>Greensboro,2247.3
+Reno>Harrisburg,2478.3
+Reno>Hartford,2855.95
+Reno>Houston,1751.9
+Reno>Indianapolis,1876.1
+Reno>Jacksonville,2274.55
+Reno>Kansas City,1696.65
+Reno>Knoxville,2016.8
+Reno>Laredo,1865.7
+Reno>Las Vegas,562.05
+Reno>Lexington,2126.4
+Reno>Little Rock,1775.0
+Reno>Los Angeles,909.45
+Reno>Louisville,1948.4
+Reno>Lubbock,1470.7
+Reno>Madison,1750.9499999999998
+Reno>Memphis,1862.4
+Reno>Milwaukee,1859.2
+Reno>Mobile,2069.0
+Reno>Montgomery,2244.2
+Reno>Nashville,1970.6
+Reno>New Orleans,1806.9499999999998
+Reno>New York,2771.05
+Reno>Norfolk,2651.7
+Reno>Oklahoma City,1447.65
+Reno>Philadelphia,2802.1
+Reno>Phoenix,899.2
+Reno>Providence,3141.0
+Reno>Raleigh,2650.0
+Reno>Richmond,2589.4
+Reno>Salt Lake City,527.6
+Reno>San Antonio,1575.7
+Reno>San Diego,624.1
+Reno>San Francisco,417.1
+Reno>Savannah,2369.6
+Reno>Shreveport,1792.65
+Reno>St. Louis,1792.2
+Reno>Syracuse,2518.5
+Reno>Tampa,2285.7
+Reno>Toledo,2071.25
+Reno>Tucson,793.75
+Reno>Tulsa,1620.5
+Reno>Washington,2566.1
+Richmond>Albany,600.2
+Richmond>Albuquerque,2114.6
+Richmond>Amarillo,1846.7
+Richmond>Atlanta,685.15
+Richmond>Austin,1691.4
+Richmond>Bakersfield,2607.8
+Richmond>Baltimore,274.55
+Richmond>Baton Rouge,1231.9499999999998
+Richmond>Birmingham,755.4
+Richmond>Boston,490.4
+Richmond>Buffalo,332.3
+Richmond>Charleston,388.2
+Richmond>Charlotte,441.5
+Richmond>Chattanooga,723.8
+Richmond>Chicago,674.8
+Richmond>Cincinnati,655.95
+Richmond>Columbia,517.1
+Richmond>Corpus Christi,1500.9
+Richmond>Dallas,1276.0
+Richmond>Dayton,585.15
+Richmond>Detroit,638.0
+Richmond>El Paso,2225.25
+Richmond>Fort Wayne,611.0999999999999
+Richmond>Fresno,2814.75
+Richmond>Grand Rapids,740.0
+Richmond>Green Bay,826.0
+Richmond>Greensboro,442.6
+Richmond>Harrisburg,172.9
+Richmond>Hartford,328.1
+Richmond>Houston,1331.1
+Richmond>Indianapolis,772.2
+Richmond>Jackson,1080.3
+Richmond>Jacksonville,721.0
+Richmond>Kansas City,916.0
+Richmond>Knoxville,625.2
+Richmond>Laredo,1742.9
+Richmond>Las Vegas,2487.8
+Richmond>Lexington,547.85
+Richmond>Little Rock,1040.55
+Richmond>Los Angeles,2754.7
+Richmond>Louisville,688.0
+Richmond>Lubbock,1677.0
+Richmond>Madison,879.0
+Richmond>Memphis,859.9
+Richmond>Milwaukee,755.75
+Richmond>Mobile,926.7
+Richmond>Montgomery,833.7
+Richmond>Nashville,774.4
+Richmond>New Orleans,1110.9499999999998
+Richmond>New York,261.7
+Richmond>Norfolk,118.2
+Richmond>Oklahoma City,1524.8000000000002
+Richmond>Philadelphia,275.05
+Richmond>Phoenix,2711.75
+Richmond>Providence,481.0
+Richmond>Raleigh,241.3
+Richmond>Reno,2618.3
+Richmond>Salt Lake City,2343.95
+Richmond>San Antonio,1598.5
+Richmond>San Diego,2647.2
+Richmond>San Francisco,2863.6
+Richmond>Savannah,524.5
+Richmond>Shreveport,1123.2
+Richmond>St. Louis,849.85
+Richmond>Syracuse,395.3
+Richmond>Tampa,1045.4
+Richmond>Toledo,585.1
+Richmond>Tucson,2456.0
+Richmond>Tulsa,1231.0
+Richmond>Washington,86.75
+Salt Lake City>Albany,2683.9
+Salt Lake City>Albuquerque,258.4
+Salt Lake City>Allentown,2516.1
+Salt Lake City>Amarillo,620.5
+Salt Lake City>Atlanta,1771.4
+Salt Lake City>Austin,1024.6
+Salt Lake City>Bakersfield,293.20000000000005
+Salt Lake City>Baltimore,2598.4
+Salt Lake City>Baton Rouge,1438.6
+Salt Lake City>Birmingham,1808.15
+Salt Lake City>Boston,2765.0
+Salt Lake City>Buffalo,2249.8
+Salt Lake City>Charleston,2205.2
+Salt Lake City>Charlotte,2088.4
+Salt Lake City>Chattanooga,1706.9
+Salt Lake City>Chicago,1740.9499999999998
+Salt Lake City>Cincinnati,1713.75
+Salt Lake City>Columbia,1975.5
+Salt Lake City>Corpus Christi,1297.95
+Salt Lake City>Dallas,1276.6
+Salt Lake City>Dayton,1786.1999999999998
+Salt Lake City>Detroit,1923.1
+Salt Lake City>El Paso,253.95
+Salt Lake City>Fort Wayne,1837.0
+Salt Lake City>Fresno,479.0
+Salt Lake City>Grand Rapids,1793.05
+Salt Lake City>Green Bay,1749.15
+Salt Lake City>Greensboro,2001.9
+Salt Lake City>Harrisburg,2261.3
+Salt Lake City>Hartford,2604.9
+Salt Lake City>Houston,1297.1
+Salt Lake City>Indianapolis,1580.3
+Salt Lake City>Jacksonville,1926.4
+Salt Lake City>Kansas City,1450.4
+Salt Lake City>Laredo,1348.0
+Salt Lake City>Las Vegas,221.5
+Salt Lake City>Lexington,1842.3
+Salt Lake City>Little Rock,1395.2
+Salt Lake City>Los Angeles,592.9
+Salt Lake City>Louisville,1710.6
+Salt Lake City>Lubbock,1003.95
+Salt Lake City>Madison,1551.8
+Salt Lake City>Memphis,1576.1
+Salt Lake City>Milwaukee,1630.6
+Salt Lake City>Mobile,1686.3000000000002
+Salt Lake City>Montgomery,1859.7
+Salt Lake City>Nashville,1660.4499999999998
+Salt Lake City>New Orleans,1409.1
+Salt Lake City>New York,2543.5
+Salt Lake City>Oklahoma City,1020.1
+Salt Lake City>Philadelphia,2526.2
+Salt Lake City>Phoenix,552.85
+Salt Lake City>Providence,2863.1
+Salt Lake City>Raleigh,2332.2
+Salt Lake City>Reno,523.9
+Salt Lake City>Richmond,2360.7
+Salt Lake City>San Antonio,1100.5
+Salt Lake City>San Diego,355.0
+Salt Lake City>San Francisco,574.35
+Salt Lake City>Savannah,2083.5
+Salt Lake City>Shreveport,1404.3000000000002
+Salt Lake City>St. Louis,1524.8
+Salt Lake City>Syracuse,2345.9
+Salt Lake City>Tampa,1911.5
+Salt Lake City>Toledo,1889.0
+Salt Lake City>Tucson,340.75
+Salt Lake City>Tulsa,1245.45
+Salt Lake City>Washington,2397.05
+San Antonio>Albany,2089.1
+San Antonio>Albuquerque,909.25
+San Antonio>Allentown,1817.7
+San Antonio>Amarillo,519.7
+San Antonio>Atlanta,941.6
+San Antonio>Austin,109.4
+San Antonio>Bakersfield,1304.5
+San Antonio>Baltimore,1840.0
+San Antonio>Baton Rouge,424.6
+San Antonio>Birmingham,877.4
+San Antonio>Boston,2074.85
+San Antonio>Buffalo,1600.55
+San Antonio>Charleston,1338.6
+San Antonio>Charlotte,1255.7
+San Antonio>Chattanooga,898.65
+San Antonio>Chicago,1164.1
+San Antonio>Cincinnati,1009.4
+San Antonio>Columbia,1126.0
+San Antonio>Corpus Christi,209.2
+San Antonio>Dallas,355.6
+San Antonio>Dayton,1194.2
+San Antonio>Detroit,1460.5
+San Antonio>El Paso,891.8
+San Antonio>Fort Wayne,1281.0
+San Antonio>Fresno,1504.8
+San Antonio>Grand Rapids,1379.7
+San Antonio>Green Bay,1390.9
+San Antonio>Greensboro,1186.0
+San Antonio>Harrisburg,1560.3
+San Antonio>Hartford,1906.8000000000002
+San Antonio>Houston,293.20000000000005
+San Antonio>Indianapolis,979.3
+San Antonio>Jacksonville,989.5
+San Antonio>Kansas City,944.8
+San Antonio>Laredo,349.29999999999995
+San Antonio>Las Vegas,1199.7
+San Antonio>Lexington,1095.7
+San Antonio>Little Rock,588.5
+San Antonio>Los Angeles,1300.8
+San Antonio>Louisville,975.0
+San Antonio>Lubbock,122.1
+San Antonio>Madison,1139.65
+San Antonio>Memphis,786.55
+San Antonio>Milwaukee,1051.6
+San Antonio>Mobile,741.45
+San Antonio>Montgomery,879.8
+San Antonio>Nashville,856.0
+San Antonio>New Orleans,513.3
+San Antonio>New York,1826.1
+San Antonio>Norfolk,1666.3
+San Antonio>Oklahoma City,214.0
+San Antonio>Philadelphia,1863.2
+San Antonio>Phoenix,1230.0
+San Antonio>Providence,2052.7
+San Antonio>Raleigh,1492.9
+San Antonio>Reno,1556.7
+San Antonio>Richmond,1607.6
+San Antonio>Salt Lake City,1115.6
+San Antonio>San Diego,1287.0
+San Antonio>San Francisco,1646.5500000000002
+San Antonio>Savannah,1152.25
+San Antonio>Shreveport,505.2
+San Antonio>St. Louis,929.05
+San Antonio>Syracuse,1757.5
+San Antonio>Tampa,822.25
+San Antonio>Toledo,1357.9
+San Antonio>Tucson,1052.8
+San Antonio>Tulsa,415.25
+San Antonio>Washington,1588.9
+San Diego>Albany,3017.75
+San Diego>Albuquerque,576.35
+San Diego>Amarillo,882.7
+San Diego>Atlanta,2053.6
+San Diego>Austin,1187.6
+San Diego>Baltimore,2946.25
+San Diego>Baton Rouge,1673.0500000000002
+San Diego>Birmingham,2017.5
+San Diego>Boston,3123.0
+San Diego>Buffalo,2538.4
+San Diego>Charleston,2466.6
+San Diego>Chattanooga,2019.8
+San Diego>Columbia,2253.2
+San Diego>Dallas,1548.8
+San Diego>Fort Wayne,2158.6
+San Diego>Fresno,242.9
+San Diego>Grand Rapids,2160.75
+San Diego>Greensboro,2309.7
+San Diego>Harrisburg,2535.7
+San Diego>Hartford,2906.7
+San Diego>Houston,1497.9
+San Diego>Indianapolis,1915.6999999999998
+San Diego>Jacksonville,2219.95
+San Diego>Kansas City,1744.9
+San Diego>Lexington,2123.75
+San Diego>Los Angeles,290.0
+San Diego>Memphis,1844.35
+San Diego>Milwaukee,1927.35
+San Diego>Mobile,1977.5
+San Diego>Montgomery,2120.2
+San Diego>Nashville,1975.8
+San Diego>New Orleans,1715.3
+San Diego>Oklahoma City,1261.0
+San Diego>Philadelphia,2911.7
+San Diego>Phoenix,286.2
+San Diego>Providence,3154.7
+San Diego>Richmond,2649.4
+San Diego>Shreveport,1675.9
+San Diego>St. Louis,1848.9
+San Diego>Syracuse,2627.4
+San Diego>Tampa,2137.3999999999996
+San Diego>Toledo,2245.1
+San Diego>Tucson,282.54999999999995
+San Diego>Tulsa,1489.15
+San Diego>Washington,2618.9
+San Francisco>Albany,3180.2
+San Francisco>Albuquerque,786.3
+San Francisco>Allentown,3098.7
+San Francisco>Amarillo,1178.45
+San Francisco>Atlanta,2306.1
+San Francisco>Austin,1591.8000000000002
+San Francisco>Bakersfield,388.8
+San Francisco>Baltimore,3174.3500000000004
+San Francisco>Baton Rouge,2016.65
+San Francisco>Birmingham,2303.0
+San Francisco>Boston,3312.35
+San Francisco>Buffalo,2733.6
+San Francisco>Charleston,2749.95
+San Francisco>Charlotte,2622.8
+San Francisco>Chattanooga,2271.3
+San Francisco>Chicago,2222.2
+San Francisco>Cincinnati,2230.5
+San Francisco>Columbia,2508.0
+San Francisco>Corpus Christi,1836.15
+San Francisco>Dallas,1823.7
+San Francisco>Dayton,2291.4
+San Francisco>Detroit,2402.8
+San Francisco>El Paso,790.6
+San Francisco>Fort Wayne,2343.3
+San Francisco>Fresno,229.4
+San Francisco>Grand Rapids,2284.7
+San Francisco>Green Bay,2221.95
+San Francisco>Greensboro,2533.4
+San Francisco>Harrisburg,2800.1
+San Francisco>Hartford,3147.5
+San Francisco>Houston,1839.6
+San Francisco>Indianapolis,2138.1
+San Francisco>Jackson,2085.8
+San Francisco>Jacksonville,2482.15
+San Francisco>Kansas City,1979.1
+San Francisco>Laredo,1873.45
+San Francisco>Las Vegas,477.29999999999995
+San Francisco>Lexington,2356.4
+San Francisco>Little Rock,1981.4
+San Francisco>Los Angeles,651.45
+San Francisco>Louisville,2180.7
+San Francisco>Lubbock,1542.6
+San Francisco>Madison,2090.4
+San Francisco>Memphis,2116.8
+San Francisco>Milwaukee,2148.85
+San Francisco>Mobile,2263.8999999999996
+San Francisco>Montgomery,2400.8500000000004
+San Francisco>Nashville,2186.8
+San Francisco>New Orleans,1984.7
+San Francisco>New York,3046.8
+San Francisco>Oklahoma City,1570.3
+San Francisco>Philadelphia,3095.7
+San Francisco>Phoenix,667.6
+San Francisco>Providence,3377.2
+San Francisco>Raleigh,2859.3
+San Francisco>Reno,421.8
+San Francisco>Richmond,2897.8
+San Francisco>Salt Lake City,578.3
+San Francisco>San Antonio,1657.4
+San Francisco>San Diego,427.0
+San Francisco>Savannah,2617.7
+San Francisco>Shreveport,1959.9
+San Francisco>St. Louis,2068.1000000000004
+San Francisco>Syracuse,2845.4
+San Francisco>Tampa,2399.4
+San Francisco>Toledo,2396.8500000000004
+San Francisco>Tucson,686.0
+San Francisco>Tulsa,1800.0
+San Francisco>Washington,2824.2
+Savannah>Albany,1102.4
+Savannah>Albuquerque,1812.6
+Savannah>Amarillo,1494.1
+Savannah>Atlanta,299.15
+Savannah>Austin,1220.1
+Savannah>Bakersfield,2304.75
+Savannah>Baltimore,738.2
+Savannah>Baton Rouge,765.9
+Savannah>Birmingham,318.1
+Savannah>Boston,955.95
+Savannah>Buffalo,700.8499999999999
+Savannah>Charleston,195.6
+Savannah>Charlotte,122.6
+Savannah>Chattanooga,372.5
+Savannah>Chicago,648.2
+Savannah>Cincinnati,426.2
+Savannah>Columbia,123.1
+Savannah>Corpus Christi,1017.4
+Savannah>Dallas,860.7
+Savannah>Dayton,566.1
+Savannah>Detroit,827.6
+Savannah>El Paso,1868.5
+Savannah>Fort Wayne,663.25
+Savannah>Fresno,2496.0
+Savannah>Grand Rapids,840.8
+Savannah>Green Bay,940.3
+Savannah>Greensboro,216.55
+Savannah>Harrisburg,576.2
+Savannah>Hartford,822.7
+Savannah>Houston,898.0
+Savannah>Indianapolis,598.3
+Savannah>Jackson,607.7
+Savannah>Jacksonville,220.1
+Savannah>Kansas City,748.6
+Savannah>Knoxville,343.9
+Savannah>Laredo,1238.6999999999998
+Savannah>Las Vegas,2208.25
+Savannah>Lexington,343.75
+Savannah>Little Rock,669.0
+Savannah>Los Angeles,2401.1
+Savannah>Louisville,467.3
+Savannah>Lubbock,1229.85
+Savannah>Madison,828.3
+Savannah>Memphis,511.7
+Savannah>Milwaukee,642.1
+Savannah>Mobile,444.9
+Savannah>Montgomery,330.6
+Savannah>Nashville,423.3
+Savannah>New Orleans,675.9000000000001
+Savannah>New York,763.0
+Savannah>Norfolk,509.5
+Savannah>Oklahoma City,1124.15
+Savannah>Philadelphia,774.0999999999999
+Savannah>Phoenix,2333.7
+Savannah>Providence,911.3
+Savannah>Raleigh,373.5
+Savannah>Reno,2386.5
+Savannah>Richmond,519.5
+Savannah>Salt Lake City,2068.2
+Savannah>San Antonio,1163.0
+Savannah>San Diego,2342.5
+Savannah>San Francisco,2625.3
+Savannah>Shreveport,693.4
+Savannah>St. Louis,636.9
+Savannah>Syracuse,825.2
+Savannah>Tampa,538.7
+Savannah>Toledo,713.0
+Savannah>Tucson,2107.8
+Savannah>Tulsa,859.0
+Savannah>Washington,556.3
+Shreveport>Albany,1621.0
+Shreveport>Albuquerque,1191.45
+Shreveport>Allentown,1338.5
+Shreveport>Amarillo,834.3
+Shreveport>Atlanta,462.9
+Shreveport>Austin,583.3499999999999
+Shreveport>Bakersfield,1644.3
+Shreveport>Baltimore,1365.55
+Shreveport>Baton Rouge,188.2
+Shreveport>Birmingham,397.6
+Shreveport>Boston,1575.75
+Shreveport>Buffalo,1166.2
+Shreveport>Charleston,864.2
+Shreveport>Charlotte,766.25
+Shreveport>Chattanooga,425.35
+Shreveport>Chicago,738.4
+Shreveport>Cincinnati,539.85
+Shreveport>Columbia,641.2
+Shreveport>Corpus Christi,417.5
+Shreveport>Dallas,169.5
+Shreveport>Dayton,750.15
+Shreveport>Detroit,1044.3
+Shreveport>El Paso,1222.5
+Shreveport>Fort Wayne,853.95
+Shreveport>Fresno,1872.1
+Shreveport>Grand Rapids,976.1
+Shreveport>Green Bay,1003.5
+Shreveport>Greensboro,706.1
+Shreveport>Harrisburg,1095.25
+Shreveport>Hartford,1436.4
+Shreveport>Houston,239.7
+Shreveport>Indianapolis,548.8
+Shreveport>Jacksonville,547.8
+Shreveport>Kansas City,570.9
+Shreveport>Laredo,675.3
+Shreveport>Las Vegas,1546.4
+Shreveport>Lexington,612.05
+Shreveport>Little Rock,156.0
+Shreveport>Los Angeles,1704.1
+Shreveport>Louisville,517.2
+Shreveport>Lubbock,584.8499999999999
+Shreveport>Madison,763.05
+Shreveport>Memphis,324.1
+Shreveport>Milwaukee,635.2
+Shreveport>Mobile,300.9
+Shreveport>Montgomery,447.9
+Shreveport>Nashville,375.25
+Shreveport>New Orleans,70.0
+Shreveport>New York,1349.0
+Shreveport>Norfolk,1173.35
+Shreveport>Oklahoma City,445.2
+Shreveport>Philadelphia,1374.0
+Shreveport>Phoenix,1661.6
+Shreveport>Providence,1564.5
+Shreveport>Raleigh,1029.5
+Shreveport>Reno,1800.5
+Shreveport>Richmond,1125.0
+Shreveport>Salt Lake City,1404.8
+Shreveport>San Antonio,500.8
+Shreveport>San Diego,1654.8
+Shreveport>San Francisco,1965.1
+Shreveport>Savannah,695.9
+Shreveport>St. Louis,506.95
+Shreveport>Syracuse,1296.2
+Shreveport>Tampa,520.6
+Shreveport>Toledo,925.25
+Shreveport>Tucson,1443.1
+Shreveport>Tulsa,203.05
+Shreveport>Washington,1133.1999999999998
+St. Louis>Albany,1238.0
+St. Louis>Albuquerque,1287.25
+St. Louis>Amarillo,1029.7
+St. Louis>Atlanta,381.0
+St. Louis>Austin,1008.3
+St. Louis>Bakersfield,1796.4
+St. Louis>Baltimore,1085.1
+St. Louis>Baton Rouge,678.6
+St. Louis>Birmingham,458.65
+St. Louis>Boston,1296.2
+St. Louis>Buffalo,755.3
+St. Louis>Charleston,748.5
+St. Louis>Chattanooga,317.8
+St. Louis>Cincinnati,237.05
+St. Louis>Columbia,543.5
+St. Louis>Corpus Christi,897.7
+St. Louis>Dallas,610.1
+St. Louis>Dayton,307.75
+St. Louis>Detroit,568.0
+St. Louis>El Paso,1411.8
+St. Louis>Fort Wayne,373.45
+St. Louis>Fresno,1972.6
+St. Louis>Grand Rapids,472.9
+St. Louis>Green Bay,513.3
+St. Louis>Greensboro,512.7
+St. Louis>Harrisburg,752.4000000000001
+St. Louis>Hartford,1129.3
+St. Louis>Houston,716.8
+St. Louis>Indianapolis,81.7
+St. Louis>Jacksonville,634.8
+St. Louis>Kansas City,128.55
+St. Louis>Las Vegas,1678.1
+St. Louis>Lexington,342.35
+St. Louis>Little Rock,376.3
+St. Louis>Los Angeles,1954.3
+St. Louis>Louisville,190.5
+St. Louis>Lubbock,957.9000000000001
+St. Louis>Madison,277.7
+St. Louis>Memphis,247.0
+St. Louis>Milwaukee,155.5
+St. Louis>Mobile,553.1
+St. Louis>Montgomery,628.55
+St. Louis>Nashville,289.9
+St. Louis>New Orleans,498.7
+St. Louis>New York,1030.75
+St. Louis>Oklahoma City,783.3
+St. Louis>Philadelphia,1078.8
+St. Louis>Phoenix,1892.9
+St. Louis>Providence,1295.7
+St. Louis>Raleigh,851.7
+St. Louis>Reno,1791.15
+St. Louis>Richmond,843.3
+St. Louis>Salt Lake City,1513.0
+St. Louis>San Antonio,906.5
+St. Louis>San Francisco,2069.1
+St. Louis>Savannah,635.15
+St. Louis>Shreveport,502.2
+St. Louis>Syracuse,882.2
+St. Louis>Tampa,853.3
+St. Louis>Toledo,464.35
+St. Louis>Tucson,1657.6
+St. Louis>Tulsa,528.2
+St. Louis>Washington,819.7
+Syracuse>Albany,375.55
+Syracuse>Albuquerque,2114.8
+Syracuse>Allentown,317.0
+Syracuse>Amarillo,1903.5
+Syracuse>Atlanta,874.85
+Syracuse>Austin,1827.5
+Syracuse>Bakersfield,2612.8
+Syracuse>Baltimore,470.75
+Syracuse>Baton Rouge,1432.8
+Syracuse>Birmingham,996.6
+Syracuse>Boston,545.1
+Syracuse>Buffalo,156.1
+Syracuse>Charleston,729.55
+Syracuse>Charlotte,735.25
+Syracuse>Chattanooga,894.45
+Syracuse>Chicago,635.2
+Syracuse>Cincinnati,773.3
+Syracuse>Columbia,784.5
+Syracuse>Corpus Christi,1685.5
+Syracuse>Dallas,1437.0
+Syracuse>Dayton,592.75
+Syracuse>Detroit,443.4
+Syracuse>El Paso,2232.7
+Syracuse>Fort Wayne,531.2
+Syracuse>Fresno,2792.4
+Syracuse>Grand Rapids,566.6
+Syracuse>Green Bay,644.5
+Syracuse>Greensboro,669.7
+Syracuse>Harrisburg,277.2
+Syracuse>Hartford,405.6
+Syracuse>Houston,1514.3
+Syracuse>Indianapolis,822.0
+Syracuse>Jackson,1263.25
+Syracuse>Jacksonville,1007.3
+Syracuse>Kansas City,910.9
+Syracuse>Knoxville,788.0999999999999
+Syracuse>Laredo,1938.6
+Syracuse>Las Vegas,2522.1
+Syracuse>Lexington,693.3
+Syracuse>Little Rock,1181.2
+Syracuse>Los Angeles,2806.9
+Syracuse>Louisville,794.9
+Syracuse>Lubbock,1812.3
+Syracuse>Madison,783.9
+Syracuse>Memphis,991.8
+Syracuse>Milwaukee,756.5
+Syracuse>Mobile,1158.6
+Syracuse>Montgomery,1098.05
+Syracuse>Nashville,932.2
+Syracuse>New Orleans,1288.9499999999998
+Syracuse>New York,308.1
+Syracuse>Norfolk,470.65
+Syracuse>Oklahoma City,1650.7
+Syracuse>Philadelphia,394.3
+Syracuse>Phoenix,2759.1
+Syracuse>Providence,641.7
+Syracuse>Raleigh,614.0
+Syracuse>Reno,2512.9
+Syracuse>Richmond,395.5
+Syracuse>Salt Lake City,2348.1
+Syracuse>San Antonio,1740.2
+Syracuse>San Francisco,2852.5
+Syracuse>Savannah,827.5
+Syracuse>Shreveport,1280.5500000000002
+Syracuse>St. Louis,884.8
+Syracuse>Tampa,1338.25
+Syracuse>Toledo,470.20000000000005
+Syracuse>Tucson,2497.4
+Syracuse>Tulsa,1372.7
+Syracuse>Washington,329.3
+Tampa>Albany,1632.5
+Tampa>Albuquerque,1650.0
+Tampa>Allentown,1298.6
+Tampa>Amarillo,1278.2
+Tampa>Atlanta,541.25
+Tampa>Austin,909.25
+Tampa>Bakersfield,2091.3
+Tampa>Baltimore,1250.4
+Tampa>Baton Rouge,447.4
+Tampa>Birmingham,425.6
+Tampa>Boston,1478.2
+Tampa>Buffalo,1208.2
+Tampa>Charleston,689.3
+Tampa>Chattanooga,576.2
+Tampa>Chicago,1018.1
+Tampa>Cincinnati,719.7
+Tampa>Columbia,578.5
+Tampa>Corpus Christi,645.85
+Tampa>Dallas,603.6
+Tampa>Dayton,943.6
+Tampa>Detroit,1253.0
+Tampa>El Paso,1656.6
+Tampa>Fort Wayne,1058.2
+Tampa>Fresno,2298.5
+Tampa>Grand Rapids,1230.35
+Tampa>Green Bay,1296.2
+Tampa>Greensboro,688.6
+Tampa>Harrisburg,1088.3
+Tampa>Hartford,1336.7
+Tampa>Houston,595.5
+Tampa>Indianapolis,840.6
+Tampa>Jacksonville,346.8
+Tampa>Kansas City,946.1500000000001
+Tampa>Knoxville,635.3
+Tampa>Las Vegas,1990.1
+Tampa>Lexington,723.05
+Tampa>Little Rock,599.4000000000001
+Tampa>Los Angeles,2121.0
+Tampa>Louisville,723.9
+Tampa>Lubbock,927.3
+Tampa>Madison,1096.6
+Tampa>Memphis,620.3
+Tampa>Milwaukee,921.2
+Tampa>Mobile,307.7
+Tampa>Montgomery,266.7
+Tampa>Nashville,579.8
+Tampa>New Orleans,506.5
+Tampa>New York,1289.2
+Tampa>Norfolk,1022.7
+Tampa>Oklahoma City,873.7
+Tampa>Philadelphia,1285.5500000000002
+Tampa>Phoenix,2056.8
+Tampa>Providence,1379.6
+Tampa>Raleigh,869.8
+Tampa>Reno,2301.9
+Tampa>Richmond,1041.65
+Tampa>Salt Lake City,1841.3
+Tampa>San Antonio,823.4
+Tampa>San Francisco,2435.15
+Tampa>Savannah,549.9
+Tampa>Shreveport,519.7
+Tampa>St. Louis,840.15
+Tampa>Syracuse,1337.55
+Tampa>Toledo,1112.7
+Tampa>Tucson,1837.3000000000002
+Tampa>Tulsa,697.5
+Toledo>Albany,811.0
+Toledo>Albuquerque,1652.2
+Toledo>Allentown,667.25
+Toledo>Amarillo,1456.5
+Toledo>Atlanta,599.9
+Toledo>Austin,1410.4
+Toledo>Bakersfield,2159.2
+Toledo>Baltimore,806.2
+Toledo>Baton Rouge,1075.7
+Toledo>Birmingham,692.1
+Toledo>Boston,947.8499999999999
+Toledo>Buffalo,366.4
+Toledo>Charleston,712.8
+Toledo>Charlotte,634.7
+Toledo>Chattanooga,581.5
+Toledo>Chicago,207.5
+Toledo>Cincinnati,436.5
+Toledo>Columbia,608.8
+Toledo>Corpus Christi,1315.35
+Toledo>Dallas,1049.8000000000002
+Toledo>Dayton,198.6
+Toledo>Detroit,152.2
+Toledo>El Paso,1785.7
+Toledo>Fort Wayne,94.4
+Toledo>Fresno,2349.15
+Toledo>Grand Rapids,179.15
+Toledo>Green Bay,282.85
+Toledo>Greensboro,506.2
+Toledo>Harrisburg,444.3
+Toledo>Hartford,787.25
+Toledo>Houston,1126.7
+Toledo>Indianapolis,397.9
+Toledo>Jackson,868.7
+Toledo>Jacksonville,822.7
+Toledo>Kansas City,473.1
+Toledo>Knoxville,488.1
+Toledo>Las Vegas,2083.6
+Toledo>Lexington,421.55
+Toledo>Little Rock,793.5999999999999
+Toledo>Los Angeles,2371.0
+Toledo>Louisville,432.4
+Toledo>Lubbock,1397.0
+Toledo>Madison,339.1
+Toledo>Memphis,621.9
+Toledo>Milwaukee,323.3
+Toledo>Mobile,867.7
+Toledo>Montgomery,874.2
+Toledo>Nashville,598.9
+Toledo>New Orleans,894.2
+Toledo>New York,681.35
+Toledo>Oklahoma City,1224.3
+Toledo>Philadelphia,744.8
+Toledo>Phoenix,2289.0
+Toledo>Providence,995.8499999999999
+Toledo>Raleigh,694.3
+Toledo>Reno,2086.0
+Toledo>Richmond,580.5
+Toledo>Salt Lake City,1868.2
+Toledo>San Antonio,1353.3
+Toledo>San Diego,2235.7
+Toledo>San Francisco,2397.25
+Toledo>Savannah,704.1
+Toledo>Shreveport,922.05
+Toledo>St. Louis,456.0
+Toledo>Syracuse,470.8
+Toledo>Tampa,1108.5
+Toledo>Tucson,2060.2
+Toledo>Tulsa,955.3
+Toledo>Washington,532.95
+Tucson>Albany,2867.6
+Tucson>Albuquerque,448.20000000000005
+Tucson>Allentown,2637.3
+Tucson>Amarillo,644.1
+Tucson>Atlanta,1841.0
+Tucson>Austin,951.9
+Tucson>Bakersfield,321.9
+Tucson>Baltimore,2715.4
+Tucson>Baton Rouge,1429.65
+Tucson>Birmingham,1824.3
+Tucson>Boston,2917.7
+Tucson>Buffalo,2394.8
+Tucson>Charleston,2273.4
+Tucson>Charlotte,2171.7
+Tucson>Chattanooga,1788.05
+Tucson>Chicago,1901.1
+Tucson>Cincinnati,1836.0500000000002
+Tucson>Columbia,2041.65
+Tucson>Corpus Christi,1220.5
+Tucson>Dallas,1296.1
+Tucson>Dayton,1948.5
+Tucson>Detroit,2096.9
+Tucson>El Paso,302.05
+Tucson>Fort Wayne,2004.7
+Tucson>Fresno,498.3
+Tucson>Grand Rapids,1991.15
+Tucson>Green Bay,1963.8
+Tucson>Greensboro,2071.3
+Tucson>Harrisburg,2395.55
+Tucson>Hartford,2775.9
+Tucson>Houston,1288.9499999999998
+Tucson>Indianapolis,1733.2
+Tucson>Jackson,1531.5
+Tucson>Jacksonville,1962.9
+Tucson>Kansas City,1606.5
+Tucson>Laredo,1215.4
+Tucson>Las Vegas,244.9
+Tucson>Lexington,1932.3
+Tucson>Little Rock,1478.65
+Tucson>Los Angeles,328.9
+Tucson>Louisville,1802.6
+Tucson>Lubbock,945.1
+Tucson>Madison,1746.7
+Tucson>Memphis,1637.8
+Tucson>Milwaukee,1761.0
+Tucson>Mobile,1717.05
+Tucson>Montgomery,1853.9
+Tucson>Nashville,1726.2
+Tucson>New Orleans,1476.0
+Tucson>New York,2667.55
+Tucson>Oklahoma City,1019.5
+Tucson>Philadelphia,2710.0
+Tucson>Phoenix,274.65
+Tucson>Providence,2935.1
+Tucson>Raleigh,2424.05
+Tucson>Reno,788.8
+Tucson>Richmond,2468.3500000000004
+Tucson>Salt Lake City,351.1
+Tucson>San Antonio,1046.8
+Tucson>San Diego,290.95
+Tucson>San Francisco,673.0
+Tucson>Savannah,2098.9
+Tucson>Shreveport,1448.3000000000002
+Tucson>St. Louis,1647.6
+Tucson>Syracuse,2492.2
+Tucson>Tampa,1841.9
+Tucson>Toledo,2049.35
+Tucson>Tulsa,1277.6
+Tucson>Washington,2464.2
+Tulsa>Albany,1723.4
+Tulsa>Albuquerque,1002.9
+Tulsa>Amarillo,641.0
+Tulsa>Atlanta,593.0
+Tulsa>Austin,487.35
+Tulsa>Bakersfield,1474.3
+Tulsa>Baltimore,1491.9
+Tulsa>Baton Rouge,298.1
+Tulsa>Boston,1701.3
+Tulsa>Buffalo,1226.6
+Tulsa>Charleston,1025.6
+Tulsa>Charlotte,913.35
+Tulsa>Chattanooga,544.5999999999999
+Tulsa>Chicago,775.5999999999999
+Tulsa>Cincinnati,620.15
+Tulsa>Columbia,783.1
+Tulsa>Corpus Christi,411.1
+Tulsa>Dallas,152.75
+Tulsa>Dayton,789.55
+Tulsa>Detroit,1062.75
+Tulsa>El Paso,1053.8
+Tulsa>Fort Wayne,882.45
+Tulsa>Fresno,1689.0
+Tulsa>Grand Rapids,976.8
+Tulsa>Green Bay,999.3
+Tulsa>Greensboro,836.2
+Tulsa>Harrisburg,1188.1
+Tulsa>Hartford,1552.3
+Tulsa>Houston,240.85
+Tulsa>Indianapolis,589.3
+Tulsa>Jackson,299.0
+Tulsa>Jacksonville,717.3
+Tulsa>Kansas City,542.5
+Tulsa>Knoxville,618.8
+Tulsa>Laredo,678.3499999999999
+Tulsa>Las Vegas,1370.6
+Tulsa>Lexington,730.4
+Tulsa>Little Rock,213.2
+Tulsa>Los Angeles,1561.3
+Tulsa>Louisville,591.8
+Tulsa>Lubbock,461.0
+Tulsa>Madison,745.65
+Tulsa>Memphis,408.1
+Tulsa>Milwaukee,657.4
+Tulsa>Mobile,476.75
+Tulsa>Montgomery,624.7
+Tulsa>Nashville,486.79999999999995
+Tulsa>New Orleans,211.7
+Tulsa>New York,1468.65
+Tulsa>Norfolk,1293.0
+Tulsa>Oklahoma City,305.5
+Tulsa>Philadelphia,1494.0
+Tulsa>Phoenix,1514.1
+Tulsa>Providence,1673.7
+Tulsa>Raleigh,1161.6
+Tulsa>Reno,1603.4499999999998
+Tulsa>Richmond,1238.1
+Tulsa>Salt Lake City,1233.6999999999998
+Tulsa>San Antonio,419.4
+Tulsa>San Diego,1505.3
+Tulsa>San Francisco,1790.8
+Tulsa>Savannah,856.7
+Tulsa>Shreveport,204.8
+Tulsa>St. Louis,520.7
+Tulsa>Syracuse,1345.1
+Tulsa>Tampa,683.05
+Tulsa>Toledo,958.8
+Tulsa>Tucson,1284.0
+Tulsa>Washington,1230.45
+Washington>Albany,564.4
+Washington>Albuquerque,2141.15
+Washington>Allentown,234.1
+Washington>Amarillo,1812.6
+Washington>Atlanta,689.85
+Washington>Austin,1698.3
+Washington>Bakersfield,2594.8
+Washington>Baltimore,300.29999999999995
+Washington>Baton Rouge,1237.15
+Washington>Birmingham,792.0
+Washington>Boston,501.9
+Washington>Buffalo,264.8
+Washington>Charleston,433.6
+Washington>Charlotte,460.8
+Washington>Chattanooga,716.9
+Washington>Cincinnati,649.3
+Washington>Columbia,542.4000000000001
+Washington>Corpus Christi,1520.5
+Washington>Dallas,1258.0
+Washington>Dayton,550.75
+Washington>Detroit,583.2
+Washington>El Paso,2191.45
+Washington>Fort Wayne,568.7
+Washington>Fresno,2757.8
+Washington>Grand Rapids,683.7
+Washington>Green Bay,787.3
+Washington>Greensboro,445.15
+Washington>Harrisburg,111.0
+Washington>Hartford,326.1
+Washington>Houston,1322.7
+Washington>Indianapolis,763.3
+Washington>Jacksonville,747.45
+Washington>Kansas City,887.8
+Washington>Knoxville,618.1
+Washington>Laredo,1794.1
+Washington>Las Vegas,2543.6499999999996
+Washington>Lexington,537.45
+Washington>Little Rock,1031.8
+Washington>Los Angeles,2749.3
+Washington>Louisville,683.3
+Washington>Lubbock,1656.8
+Washington>Madison,820.3499999999999
+Washington>Memphis,862.95
+Washington>Milwaukee,736.75
+Washington>Mobile,934.15
+Washington>Montgomery,848.5
+Washington>Nashville,783.8
+Washington>New Orleans,1134.1
+Washington>New York,233.35000000000002
+Washington>Oklahoma City,1517.9
+Washington>Philadelphia,272.29999999999995
+Washington>Phoenix,2677.8
+Washington>Providence,511.40000000000003
+Washington>Raleigh,308.6
+Washington>Reno,2579.7
+Washington>Richmond,85.69999999999999
+Washington>Salt Lake City,2298.6
+Washington>San Antonio,1613.7
+Washington>San Diego,2530.9
+Washington>San Francisco,2831.5
+Washington>Savannah,555.5
+Washington>Shreveport,1129.3
+Washington>St. Louis,821.8
+Washington>Syracuse,334.0
+Washington>Tampa,1091.25
+Washington>Toledo,533.75
+Washington>Tucson,2486.3
+Washington>Tulsa,1247.0

@@ -1,0 +1,74 @@
+{
+  "data_quality": {
+    "train_rows": 48000,
+    "validation_rows": 12000,
+    "train_negative_weight": 292,
+    "train_missing_weight": 300,
+    "train_missing_market_index": 374,
+    "val_missing_market_index": 249,
+    "val_rows_with_unseen_city": 0.12058333333333333
+  },
+  "folds": [
+    {
+      "fold": "train < 2025-05-01 | validate 2025-05-01..2025-06-30",
+      "n_val": 9696,
+      "model_MAE": 83.94747563896031,
+      "model_MedAE": 17.663098290169955,
+      "model_MAPE_%": 3.4728740814540346,
+      "model_MdAPE_%": 0.9279859939165482,
+      "model_RMSE": 627.3747332808764,
+      "base_MAE": 206.18429434903717,
+      "base_MedAE": 139.36916833860693,
+      "base_MAPE_%": 11.011408696752383,
+      "base_MdAPE_%": 7.046453156517682,
+      "base_RMSE": 654.1803110446749
+    },
+    {
+      "fold": "train < 2025-07-01 | validate 2025-07-01..2025-08-31",
+      "n_val": 9671,
+      "model_MAE": 128.79708272904958,
+      "model_MedAE": 47.23434709011917,
+      "model_MAPE_%": 6.204786083479795,
+      "model_MdAPE_%": 2.013921463191646,
+      "model_RMSE": 628.3639387773617,
+      "base_MAE": 222.7312102524866,
+      "base_MedAE": 113.26987987235321,
+      "base_MAPE_%": 10.105531489609128,
+      "base_MdAPE_%": 6.699325989532114,
+      "base_RMSE": 662.874707071885
+    },
+    {
+      "fold": "train < 2025-09-01 | validate 2025-09-01..2025-10-31",
+      "n_val": 9523,
+      "model_MAE": 101.1837898506334,
+      "model_MedAE": 33.790003078356904,
+      "model_MAPE_%": 4.342938191914723,
+      "model_MdAPE_%": 1.7193164545030182,
+      "model_RMSE": 632.8635619870084,
+      "base_MAE": 229.09657316845033,
+      "base_MedAE": 115.7156754178261,
+      "base_MAPE_%": 10.487418950668491,
+      "base_MdAPE_%": 6.801434855590214,
+      "base_RMSE": 670.6599545300177
+    }
+  ],
+  "mean_over_folds": {
+    "model_MAE": 104.64278273954777,
+    "model_MedAE": 32.89581615288201,
+    "model_MAPE_%": 4.673532785616184,
+    "model_MdAPE_%": 1.5537413038704042,
+    "model_RMSE": 629.5340780150822,
+    "base_MAE": 219.33735925665803,
+    "base_MedAE": 122.78490787626208,
+    "base_MAPE_%": 10.53478637901,
+    "base_MdAPE_%": 6.849071333880002,
+    "base_RMSE": 662.5716575488592
+  },
+  "unseen_city_holdout": {
+    "MAE": 101.37056036121213,
+    "MedAE": 37.02688398332172,
+    "MAPE_%": 4.4311525383568995,
+    "MdAPE_%": 1.7584075750275467,
+    "RMSE": 607.9472729399139
+  }
+}
